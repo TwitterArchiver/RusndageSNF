@@ -1,0 +1,623 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597226799105",
+          "name": "B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597172203520",
+          "name": "Services - B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10040692468",
+          "name": "GitHub"
+        }
+      }
+    ],
+    "conversation_id": "2123999740794962423",
+    "created_at": "2026-11-21T04:39:34.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T05:39:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123999740794962423"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1574358430877261824",
+          "start": 3,
+          "username": "momoai_daily"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123999740794962423",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1320
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123697889591627928",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @momoai_daily: 你可能不知道，闲鱼上所谓浙大清北程序员的演唱会抢票程序其实都来自 GitHub，而这些项目都是完全免费的：\n\n1.多平台演唱会抢票脚本（大麦网、淘票票、缤玩岛等）（4.4k stars）\n支持大麦网、淘票票、缤玩岛等多个平台的演唱会演出抢票脚…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2123697876102717440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXjj92taoAAxC09.jpg",
+        "width": 900
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123697876098555904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXjj92sbIAAISJZ.jpg",
+        "width": 900
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123697876090109953",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXjj92qaQAEzG1m.jpg",
+        "width": 900
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2123999740794962423",
+        "created_at": "2026-11-21T04:39:34.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T05:39:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123999740794962423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1574358430877261824",
+              "start": 3,
+              "username": "momoai_daily"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123999740794962423",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1320
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123697889591627928",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @momoai_daily: 你可能不知道，闲鱼上所谓浙大清北程序员的演唱会抢票程序其实都来自 GitHub，而这些项目都是完全免费的：\n\n1.多平台演唱会抢票脚本（大麦网、淘票票、缤玩岛等）（4.4k stars）\n支持大麦网、淘票票、缤玩岛等多个平台的演唱会演出抢票脚…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123697876102717440",
+            "3_2123697876098555904",
+            "3_2123697876090109953"
+          ]
+        },
+        "author_id": "1574358430877261824",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2123697889591627928",
+        "created_at": "2026-11-20T08:40:07.000Z",
+        "display_text_range": [
+          0,
+          168
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T09:40:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123697889591627928"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "支持大麦网，淘票票、缤玩岛等多个平台，演唱会演出抢票脚本. Contribute to Guyungy/damaihelper development by creating an account on GitHub.",
+              "display_url": "github.com/Guyungy/damaih…",
+              "end": 168,
+              "expanded_url": "https://github.com/Guyungy/damaihelper",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2121884896838737921/baCgvABt?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2121884896838737921/baCgvABt?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 145,
+              "status": 200,
+              "title": "GitHub - Guyungy/damaihelper: 支持大麦网，淘票票、缤玩岛等多个平台，演唱会演出抢票脚本",
+              "unwound_url": "https://github.com/Guyungy/damaihelper",
+              "url": "https://t.co/ukxnW8tIG7"
+            },
+            {
+              "display_url": "pic.x.com/HSVmZ3hp50",
+              "end": 192,
+              "expanded_url": "https://x.com/momoai_daily/status/2123697889591627928/photo/1",
+              "media_key": "3_2123697876102717440",
+              "start": 169,
+              "url": "https://t.co/HSVmZ3hp50"
+            },
+            {
+              "display_url": "pic.x.com/HSVmZ3hp50",
+              "end": 192,
+              "expanded_url": "https://x.com/momoai_daily/status/2123697889591627928/photo/2",
+              "media_key": "3_2123697876098555904",
+              "start": 169,
+              "url": "https://t.co/HSVmZ3hp50"
+            },
+            {
+              "display_url": "pic.x.com/HSVmZ3hp50",
+              "end": 192,
+              "expanded_url": "https://x.com/momoai_daily/status/2123697889591627928/photo/3",
+              "media_key": "3_2123697876090109953",
+              "start": 169,
+              "url": "https://t.co/HSVmZ3hp50"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123697889591627928",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123697876102717440"
+          },
+          {
+            "media_key": "3_2123697876098555904"
+          },
+          {
+            "media_key": "3_2123697876090109953"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "github.com/Guyungy/damaih…",
+                "end": 168,
+                "expanded_url": "https://github.com/Guyungy/damaihelper",
+                "start": 145,
+                "url": "https://t.co/iMKz36IhpJ"
+              },
+              {
+                "display_url": "github.com/WECENG/ticket-…",
+                "end": 280,
+                "expanded_url": "https://github.com/WECENG/ticket-purchase?tab=readme-ov-file",
+                "start": 257,
+                "url": "https://t.co/lBvdVxT7Cn"
+              },
+              {
+                "display_url": "github.com/brokenleg13/se…",
+                "end": 379,
+                "expanded_url": "https://github.com/brokenleg13/selfuse-ticket-bot",
+                "start": 356,
+                "url": "https://t.co/eMZyCAymnN"
+              }
+            ]
+          },
+          "text": "你可能不知道，闲鱼上所谓浙大清北程序员的演唱会抢票程序其实都来自 GitHub，而这些项目都是完全免费的：\n\n1.多平台演唱会抢票脚本（大麦网、淘票票、缤玩岛等）（4.4k stars）\n支持大麦网、淘票票、缤玩岛等多个平台的演唱会演出抢票脚本（Python + Rust + Vue）\n🔗https://t.co/iMKz36IhpJ\n\n2.大麦自动抢票（Web端 + 移动端）（7.5k stars）\n大麦自动抢票，支持人员、城市、日期场次、价格选择，支持智能选择城市/票价/观演人、配置灵活、带重试机制。\n🔗https://t.co/lBvdVxT7Cn\n\n3.泰国/韩国票务平台抢票（230 stars）  \n目前功能设计只适合捡漏（只是一个辅助插件 做不到商业级的抢票能力），可以自己拿去实现新功能\n🔗https://t.co/eMZyCAymnN"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6282,
+          "impression_count": 446689,
+          "like_count": 7700,
+          "quote_count": 40,
+          "reply_count": 69,
+          "retweet_count": 1320
+        },
+        "reply_settings": "everyone",
+        "text": "你可能不知道，闲鱼上所谓浙大清北程序员的演唱会抢票程序其实都来自 GitHub，而这些项目都是完全免费的：\n\n1.多平台演唱会抢票脚本（大麦网、淘票票、缤玩岛等）（4.4k stars）\n支持大麦网、淘票票、缤玩岛等多个平台的演唱会演出抢票脚本（Python + Rust + Vue）\n🔗https://t.co/ukxnW8tIG7 https://t.co/HSVmZ3hp50"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2123999740794962423",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2396,
+          "following_count": 1144,
+          "like_count": 31928,
+          "listed_count": 7,
+          "media_count": 599,
+          "tweet_count": 6583
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-26T11:21:29.000Z",
+        "description": "🕹️ 04 央企裸辞｜一个爱玩 AI 的英语博主\n🌍 雅思7.5 · 日语 N2｜持续分享 AI +语言学习干货\n💻 偶尔抽象｜所有内容纯小白友好、文科生友好\n🔗 tg 交流群：https://t.co/fhClpBHzg2",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/MomoIntelligen…",
+                "end": 112,
+                "expanded_url": "http://t.me/MomoIntelligence",
+                "start": 89,
+                "url": "https://t.co/fhClpBHzg2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "p2.cloud-ie.cc/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://p2.cloud-ie.cc/#/register?code=hC59hua4",
+                "start": 0,
+                "url": "https://t.co/tuQ79yFz1e"
+              }
+            ]
+          }
+        },
+        "id": "1574358430877261824",
+        "is_identity_verified": false,
+        "location": "自用梯子👉",
+        "most_recent_tweet_id": "2123978983528432111",
+        "name": "momoai沫沫🫧",
+        "pinned_tweet_id": "2104136225120772358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1574358430877261824/1788172359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081237462513246208/6jG6GpFf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13311,
+          "following_count": 1708,
+          "like_count": 8755,
+          "listed_count": 63,
+          "media_count": 436,
+          "tweet_count": 6427
+        },
+        "url": "https://t.co/tuQ79yFz1e",
+        "username": "momoai_daily",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

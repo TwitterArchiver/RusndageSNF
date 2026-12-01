@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2112164522178003338",
+    "created_at": "2026-10-20T09:41:06.000Z",
+    "display_text_range": [
+      9,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T10:41:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112479209998463120"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "97209551",
+          "start": 0,
+          "username": "kiss486"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112479209998463120",
+    "in_reply_to_user_id": "97209551",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112164522178003338",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kiss486 这只是怼进去很深，不能说明它很大"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 26610,
+        "height": 1280,
+        "media_key": "13_2112164093230710784",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112164093230710784/img/D7jZHIkcvEnJADk_.jpg",
+        "public_metrics": {
+          "view_count": 1698184
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112164093230710784/vid/avc1/320x568/aG_BoLnY6HcQ01BC.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112164093230710784/vid/avc1/480x852/XwSPHUTeKEX5e07P.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112164093230710784/vid/avc1/720x1280/pckfIDIom81WVmNm.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112164093230710784/pl/zHpGPL0IBnP3rqYF.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2112164522178003338",
+        "created_at": "2026-10-20T09:41:06.000Z",
+        "display_text_range": [
+          9,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T10:41:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112479209998463120"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "97209551",
+              "start": 0,
+              "username": "kiss486"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112479209998463120",
+        "in_reply_to_user_id": "97209551",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112164522178003338",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kiss486 这只是怼进去很深，不能说明它很大"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112164093230710784"
+          ]
+        },
+        "author_id": "97209551",
+        "conversation_id": "2112164522178003338",
+        "created_at": "2026-10-19T12:50:38.000Z",
+        "display_text_range": [
+          0,
+          188
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T13:50:07.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112164391311560903",
+          "2112164522178003338"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y0zIeKiDwa",
+              "end": 212,
+              "expanded_url": "https://x.com/kiss486/status/2112164522178003338/video/1",
+              "media_key": "13_2112164093230710784",
+              "start": 189,
+              "url": "https://t.co/Y0zIeKiDwa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112164522178003338",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2112164093230710784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8439,
+          "impression_count": 2481291,
+          "like_count": 22686,
+          "quote_count": 498,
+          "reply_count": 547,
+          "retweet_count": 1627
+        },
+        "reply_settings": "everyone",
+        "text": "中國。醫生從男子肛門裡取出超巨大的假陽具。\nIn China, doctors removed an enormous dildo from a man's anus.\n中国で、医師が男性の肛門から巨大なディルドを摘出した。\nEn China, los médicos extrajeron un consolador enorme del ano de un hombre. https://t.co/Y0zIeKiDwa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2112479209998463120",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2386,
+          "following_count": 1128,
+          "like_count": 31527,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6440
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-12-16T13:35:03.000Z",
+        "description": "歡迎追蹤我的推特，掌握全球最新動態！\nFollow my Twitter for the latest global updates!\n世界の最新情報は私のTwitterでチェックしてください！\n日台友善関係が永遠に続きますように",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UC8jYJ…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/channel/UC8jYJr7i4I9BJ3tsv2f8kgw",
+                "start": 0,
+                "url": "https://t.co/JDF4Fk0wC9"
+              }
+            ]
+          }
+        },
+        "id": "97209551",
+        "is_identity_verified": false,
+        "location": "台北",
+        "most_recent_tweet_id": "2112461236223041914",
+        "name": "MR.486",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/97209551/1523226724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1223396348466102272/qjVxXs8E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 171434,
+          "following_count": 3638,
+          "like_count": 50484,
+          "listed_count": 435,
+          "media_count": 12040,
+          "tweet_count": 54315
+        },
+        "url": "https://t.co/JDF4Fk0wC9",
+        "username": "kiss486",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

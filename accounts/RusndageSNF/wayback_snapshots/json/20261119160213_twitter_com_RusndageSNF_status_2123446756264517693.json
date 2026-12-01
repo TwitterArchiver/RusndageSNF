@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2123357442960683310",
+    "created_at": "2026-11-19T16:02:13.000Z",
+    "display_text_range": [
+      9,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T17:02:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123446756264517693"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "921003533218000896",
+          "start": 0,
+          "username": "MoeQike"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123446756264517693",
+    "in_reply_to_user_id": "921003533218000896",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123357442960683310",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MoeQike 我不知道该怎么安慰你，最起码再也不会有机会见面了而不是像我前男友一样给你虚无缥缈的幻想，早点走出去吧，人活着才能坚持到有希望的那一天"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1334,
+        "media_key": "3_2123357407992823808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeuUAKbQAA9NDu.jpg",
+        "width": 750
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123357408001187840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeuUAMa4AAg9xO.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123357408005394432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeuUANbEAAz3ts.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1430,
+        "media_key": "3_2123357408013717504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeuUAPaEAADR7K.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2123357442960683310",
+        "created_at": "2026-11-19T16:02:13.000Z",
+        "display_text_range": [
+          9,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T17:02:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123446756264517693"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "921003533218000896",
+              "start": 0,
+              "username": "MoeQike"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123446756264517693",
+        "in_reply_to_user_id": "921003533218000896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123357442960683310",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MoeQike 我不知道该怎么安慰你，最起码再也不会有机会见面了而不是像我前男友一样给你虚无缥缈的幻想，早点走出去吧，人活着才能坚持到有希望的那一天"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123357407992823808",
+            "3_2123357408001187840",
+            "3_2123357408005394432",
+            "3_2123357408013717504"
+          ]
+        },
+        "author_id": "921003533218000896",
+        "conversation_id": "2123357442960683310",
+        "created_at": "2026-11-19T10:07:19.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:07:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123357442960683310"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZoSNARsqL9",
+              "end": 115,
+              "expanded_url": "https://x.com/MoeQike/status/2123357442960683310/photo/1",
+              "media_key": "3_2123357407992823808",
+              "start": 92,
+              "url": "https://t.co/ZoSNARsqL9"
+            },
+            {
+              "display_url": "pic.x.com/ZoSNARsqL9",
+              "end": 115,
+              "expanded_url": "https://x.com/MoeQike/status/2123357442960683310/photo/2",
+              "media_key": "3_2123357408001187840",
+              "start": 92,
+              "url": "https://t.co/ZoSNARsqL9"
+            },
+            {
+              "display_url": "pic.x.com/ZoSNARsqL9",
+              "end": 115,
+              "expanded_url": "https://x.com/MoeQike/status/2123357442960683310/photo/3",
+              "media_key": "3_2123357408005394432",
+              "start": 92,
+              "url": "https://t.co/ZoSNARsqL9"
+            },
+            {
+              "display_url": "pic.x.com/ZoSNARsqL9",
+              "end": 115,
+              "expanded_url": "https://x.com/MoeQike/status/2123357442960683310/photo/4",
+              "media_key": "3_2123357408013717504",
+              "start": 92,
+              "url": "https://t.co/ZoSNARsqL9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123357442960683310",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123357407992823808"
+          },
+          {
+            "media_key": "3_2123357408001187840"
+          },
+          {
+            "media_key": "3_2123357408005394432"
+          },
+          {
+            "media_key": "3_2123357408013717504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2142,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "太多太多的回忆了\n再见，祝你在那个世界里幸福\n沉没成本越大的那个人，越不愿意放弃\n\n为什么没有单独给我发告别信留下来？\n或许这样我就可以保住你了\n保了你两年多，没保住你任性的这几个月 https://t.co/ZoSNARsqL9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2123446756264517693",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2395,
+          "following_count": 1143,
+          "like_count": 31925,
+          "listed_count": 7,
+          "media_count": 599,
+          "tweet_count": 6568
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-10-19T13:22:08.000Z",
+        "description": "INFJ-T | 小透明 | 什么都不知道 | 缺爱 | 渴望陪伴 | 记录日常生活 | 摄影 | 旅行 | 想扩列交朋友，交友大欢迎～\n🫧 人生最温柔的三重境界：不期而遇、不言而喻、不药而愈。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "quq.cat",
+                "end": 23,
+                "expanded_url": "https://quq.cat",
+                "start": 0,
+                "url": "https://t.co/XbChQcGHz3"
+              }
+            ]
+          }
+        },
+        "id": "921003533218000896",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2123357442960683310",
+        "name": "琪可",
+        "pinned_tweet_id": "2121936931185672223",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/921003533218000896/1758037576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117965894748119040/rZ5lxBIu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1789,
+          "following_count": 380,
+          "like_count": 1369,
+          "listed_count": 4,
+          "media_count": 684,
+          "tweet_count": 1612
+        },
+        "url": "https://t.co/XbChQcGHz3",
+        "username": "MoeQike",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

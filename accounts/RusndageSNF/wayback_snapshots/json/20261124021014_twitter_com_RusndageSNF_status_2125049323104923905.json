@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2125017715836670107",
+    "created_at": "2026-11-24T02:10:14.000Z",
+    "display_text_range": [
+      27,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T03:10:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125049323104923905"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1853409254977437697",
+          "start": 0,
+          "username": "L7inLin7"
+        },
+        {
+          "end": 26,
+          "id": "943439286287851520",
+          "start": 10,
+          "username": "KagurazakaChiwa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125049323104923905",
+    "in_reply_to_user_id": "1853409254977437697",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125017715836670107",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@L7inLin7 @KagurazakaChiwa 我我我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2125017715836670107",
+        "created_at": "2026-11-24T02:10:14.000Z",
+        "display_text_range": [
+          27,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:10:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125049323104923905"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1853409254977437697",
+              "start": 0,
+              "username": "L7inLin7"
+            },
+            {
+              "end": 26,
+              "id": "943439286287851520",
+              "start": 10,
+              "username": "KagurazakaChiwa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125049323104923905",
+        "in_reply_to_user_id": "1853409254977437697",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125017715836670107",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@L7inLin7 @KagurazakaChiwa 我我我"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1853409254977437697",
+        "conversation_id": "2125017715836670107",
+        "created_at": "2026-11-24T00:04:39.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T01:04:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125017715836670107"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/l7inlin7/statu…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/l7inlin7/status/2124976142801400289",
+              "start": 17,
+              "url": "https://t.co/URxm3xltHm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125017715836670107",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 102,
+          "like_count": 7,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124976142801400289",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "转赞评抽一盒绿普 25早八点开奖 https://t.co/URxm3xltHm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2125049323104923905",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2397,
+          "following_count": 1144,
+          "like_count": 31985,
+          "listed_count": 7,
+          "media_count": 600,
+          "tweet_count": 6612
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T12:09:43.000Z",
+        "description": "我 死宅 很丑 只爱二次元纸片人 不要对我抱有希望 OK？🚪52/88/166/520 接线下 只收口令\n单机中…..//isfp//低精力//性格恶劣//不善交际\n戒除成瘾//拒绝滥用//停止自伤//保持质疑\nNo Idea Is Beyond Question — Not Even Our Own.",
+        "id": "1853409254977437697",
+        "is_identity_verified": false,
+        "location": "二次元",
+        "most_recent_tweet_id": "2125043841216757864",
+        "name": "小海苔",
+        "pinned_tweet_id": "2100155848253485076",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853409254977437697/1734438874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1853409344370716673/vBvmXquR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 364,
+          "following_count": 83,
+          "like_count": 836,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 430
+        },
+        "url": "",
+        "username": "L7inLin7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-20T11:13:48.000Z",
+        "description": "岚过天卿 • 最好的宝宝 @miow2233 • 老师(大人)的学生(孩子) @avis_syanite • 小桜 @3a4kura",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 13,
+                "username": "miow2233"
+              },
+              {
+                "end": 52,
+                "start": 39,
+                "username": "avis_syanite"
+              },
+              {
+                "end": 66,
+                "start": 58,
+                "username": "3a4kura"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.kagurazakasenba.com",
+                "end": 23,
+                "expanded_url": "https://blog.kagurazakasenba.com",
+                "start": 0,
+                "url": "https://t.co/1V6Dtsg7aQ"
+              }
+            ]
+          }
+        },
+        "id": "943439286287851520",
+        "is_identity_verified": false,
+        "location": "尖沙咀",
+        "most_recent_tweet_id": "2125048759839318396",
+        "name": "🌸❀神楽坂　千羽✿💮",
+        "pinned_tweet_id": "2124461476119449648",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/943439286287851520/1795092042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124460841739423744/thka1TfC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3898,
+          "following_count": 6741,
+          "like_count": 137886,
+          "listed_count": 8,
+          "media_count": 2623,
+          "tweet_count": 41267
+        },
+        "url": "https://t.co/1V6Dtsg7aQ",
+        "username": "KagurazakaChiwa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

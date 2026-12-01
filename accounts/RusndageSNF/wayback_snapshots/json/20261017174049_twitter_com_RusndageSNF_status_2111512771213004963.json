@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2111425536551710853",
+    "created_at": "2026-10-17T17:40:49.000Z",
+    "display_text_range": [
+      10,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T18:40:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111512771213004963"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1882671462210998272",
+          "start": 0,
+          "username": "HosinoEJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111512771213004963",
+    "in_reply_to_user_id": "1882671462210998272",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111425536551710853",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HosinoEJ 所以到我的话应该是没有名额了吧？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2111425536551710853",
+        "created_at": "2026-10-17T17:40:49.000Z",
+        "display_text_range": [
+          10,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:40:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111512771213004963"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1882671462210998272",
+              "start": 0,
+              "username": "HosinoEJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111512771213004963",
+        "in_reply_to_user_id": "1882671462210998272",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111425536551710853",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HosinoEJ 所以到我的话应该是没有名额了吧？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1882671462210998272",
+        "conversation_id": "2111425536551710853",
+        "created_at": "2026-10-17T11:54:10.000Z",
+        "display_text_range": [
+          0,
+          180
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:54:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111425536551710853"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "MTF.LGBT",
+              "end": 23,
+              "expanded_url": "https://MTF.LGBT",
+              "start": 0,
+              "status": 200,
+              "title": "HosinoNeko's Blog",
+              "unwound_url": "https://MTF.LGBT",
+              "url": "https://t.co/bHqqFzEdDN"
+            },
+            {
+              "description": "Cloud Mail 是一个 Serverless 响应式邮箱服务，支持邮件发送，可部署到 Cloudflare 平台，降低服务器成本。Cloud Mail is a serverless responsive email service that supports email sending and can be deployed on Cloudflare to reduce server costs.",
+              "display_url": "mail.mtf.lgbt",
+              "end": 66,
+              "expanded_url": "https://mail.mtf.lgbt",
+              "images": [
+                {
+                  "height": 192,
+                  "url": "https://pbs.twimg.com/news_img/2111425538523017216/qN9ZY-3h?format=png&name=orig",
+                  "width": 192
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2111425538523017216/qN9ZY-3h?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 43,
+              "status": 200,
+              "title": "Cloud Mail",
+              "unwound_url": "https://mail.mtf.lgbt",
+              "url": "https://t.co/VJtA4a6Hpy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111425536551710853",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "MTF.LGBT",
+                "end": 23,
+                "expanded_url": "http://MTF.LGBT",
+                "start": 0,
+                "url": "https://t.co/mUAaffv9x7"
+              },
+              {
+                "display_url": "mail.mtf.lgbt",
+                "end": 66,
+                "expanded_url": "https://mail.mtf.lgbt",
+                "start": 43,
+                "url": "https://t.co/CEWwkQkMYb"
+              }
+            ]
+          },
+          "text": "https://t.co/mUAaffv9x7\n现在我们推出邮箱服务！\n现在，各位打开https://t.co/CEWwkQkMYb 就可以注册您的@mtf.lgbt邮箱了！\n因为目前处于ALPHA测试阶段，并且使用到的服务有免费限额限制，因此我们暂时先邀请100名首发用户体验。\n另外，因为没有SMTP等服务商，因此很遗憾我们暂时不能在gmail、apple mail中登录域名，十分抱歉。\n注册码在这里，限使用100次：c8UQEUJp\n\nHosinoNeko"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 7486,
+          "like_count": 109,
+          "quote_count": 7,
+          "reply_count": 20,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/bHqqFzEdDN\n现在我们推出邮箱服务！\n现在，各位打开https://t.co/VJtA4a6Hpy 就可以注册您的@mtf.lgbt邮箱了！\n因为目前处于ALPHA测试阶段，并且使用到的服务有免费限额限制，因此我们暂时先邀请100名首发用户体验。\n另外，因为没有SMTP等服务商，因此很遗憾我们暂时不能在gmail、apple"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2111512771213004963",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2385,
+          "following_count": 1127,
+          "like_count": 31480,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6423
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-24T06:07:32.000Z",
+        "description": "https://t.co/mUAaffv9x7站長",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "MTF.LGBT",
+                "end": 23,
+                "expanded_url": "http://MTF.LGBT",
+                "start": 0,
+                "url": "https://t.co/mUAaffv9x7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mtf.lgbt",
+                "end": 23,
+                "expanded_url": "https://mtf.lgbt",
+                "start": 0,
+                "url": "https://t.co/zzskjhUXw2"
+              }
+            ]
+          }
+        },
+        "id": "1882671462210998272",
+        "is_identity_verified": false,
+        "location": "TaiPei",
+        "most_recent_tweet_id": "2111512703491871144",
+        "name": "HosinoNeko",
+        "pinned_tweet_id": "2104926841668768056",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1882671462210998272/1744719573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078823944208195584/ihFWiaXO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1219,
+          "following_count": 656,
+          "like_count": 4976,
+          "listed_count": 3,
+          "media_count": 1004,
+          "tweet_count": 5035
+        },
+        "url": "https://t.co/zzskjhUXw2",
+        "username": "HosinoEJ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

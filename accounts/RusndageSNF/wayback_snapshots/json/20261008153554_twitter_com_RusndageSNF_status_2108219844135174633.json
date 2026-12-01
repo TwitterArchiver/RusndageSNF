@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2107816233429340246",
+    "created_at": "2026-10-08T15:35:54.000Z",
+    "display_text_range": [
+      19,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T16:35:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108219844135174633"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1563521014788935683",
+          "start": 0,
+          "username": "Hur7Lu"
+        },
+        {
+          "end": 18,
+          "id": "1521542833072660484",
+          "start": 8,
+          "username": "yuric_ori"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108219844135174633",
+    "in_reply_to_user_id": "1563521014788935683",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107970061721800791",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hur7Lu @yuric_ori 这特么是哪个白纸"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2107816233429340246",
+        "created_at": "2026-10-08T15:35:54.000Z",
+        "display_text_range": [
+          19,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T16:35:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108219844135174633"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1563521014788935683",
+              "start": 0,
+              "username": "Hur7Lu"
+            },
+            {
+              "end": 18,
+              "id": "1521542833072660484",
+              "start": 8,
+              "username": "yuric_ori"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108219844135174633",
+        "in_reply_to_user_id": "1563521014788935683",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107970061721800791",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hur7Lu @yuric_ori 这特么是哪个白纸"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563521014788935683",
+        "conversation_id": "2107816233429340246",
+        "created_at": "2026-10-07T23:03:21.000Z",
+        "display_text_range": [
+          11,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T00:03:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107970061721800791"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1521542833072660484",
+              "start": 0,
+              "username": "yuric_ori"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107970061721800791",
+        "in_reply_to_user_id": "1521542833072660484",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 62457,
+          "like_count": 677,
+          "quote_count": 7,
+          "reply_count": 45,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107816233429340246",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuric_ori 前几年去上海的乌鲁木齐中路可以找到很多，现在不知道还有没有"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2108219844135174633",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2388,
+          "following_count": 1122,
+          "like_count": 31364,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6373
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T13:37:55.000Z",
+        "description": "",
+        "id": "1563521014788935683",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107992334377857446",
+        "name": "acutus",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1646619777991933956/irYOvwSU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22,
+          "following_count": 144,
+          "like_count": 6240,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 172
+        },
+        "url": "",
+        "username": "Hur7Lu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-03T17:31:11.000Z",
+        "description": "沃叫欲礼 | 梗图趣事 | 文案收集者 | fufu死忠粉 |",
+        "id": "1521542833072660484",
+        "is_identity_verified": false,
+        "location": "地球Online",
+        "most_recent_tweet_id": "2108203353432117475",
+        "name": "欲礼",
+        "pinned_tweet_id": "2104053346407788755",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1521542833072660484/1788852171",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098271914645164032/eaw5aYid_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2299,
+          "following_count": 1781,
+          "like_count": 535,
+          "listed_count": 2,
+          "media_count": 186,
+          "tweet_count": 676
+        },
+        "url": "",
+        "username": "yuric_ori",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

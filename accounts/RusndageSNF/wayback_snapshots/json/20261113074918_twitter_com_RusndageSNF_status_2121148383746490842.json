@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2120988253021176181",
+    "created_at": "2026-11-13T07:49:18.000Z",
+    "display_text_range": [
+      10,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T08:49:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121148383746490842"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1834826132270743552",
+          "start": 0,
+          "username": "KazimasX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121148383746490842",
+    "in_reply_to_user_id": "1834826132270743552",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120988253021176181",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KazimasX 谁家涩涩小ka"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15416,
+        "height": 1080,
+        "media_key": "13_2120776992064937984",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120776992064937984/img/EZsge9Mz7jBURx-H.jpg",
+        "public_metrics": {
+          "view_count": 3509
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120776992064937984/vid/avc1/480x270/SKjGKUxl78Fswt5z.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120776992064937984/vid/avc1/640x360/0Kf8k5QUBwFfAKHn.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120776992064937984/vid/avc1/1280x720/i-tAJ-L93-pFbhx8.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120776992064937984/pl/0qONiqD-3FOn2_Ds.m3u8?tag=14"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2120988253021176181",
+        "created_at": "2026-11-13T07:49:18.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:49:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121148383746490842"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1834826132270743552",
+              "start": 0,
+              "username": "KazimasX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121148383746490842",
+        "in_reply_to_user_id": "1834826132270743552",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120988253021176181",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KazimasX 谁家涩涩小ka"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120776992064937984"
+          ]
+        },
+        "author_id": "1834826132270743552",
+        "conversation_id": "2120988253021176181",
+        "created_at": "2026-11-12T21:13:00.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T22:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120988253021176181"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PFojNx5V1t",
+              "end": 30,
+              "expanded_url": "https://x.com/KazimasX/status/2120988253021176181/video/1",
+              "media_key": "13_2120776992064937984",
+              "start": 7,
+              "url": "https://t.co/PFojNx5V1t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120988253021176181",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2120776992064937984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 45,
+          "impression_count": 4133,
+          "like_count": 152,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "好想要... https://t.co/PFojNx5V1t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2121148383746490842",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2396,
+          "following_count": 1143,
+          "like_count": 31893,
+          "listed_count": 7,
+          "media_count": 599,
+          "tweet_count": 6540
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-14T05:27:00.000Z",
+        "description": "ka星外星人desu！在地球的话大概就是小男娘吧！",
+        "id": "1834826132270743552",
+        "is_identity_verified": false,
+        "location": "ka星ka国ka市ka城幸ka小区9幢102",
+        "most_recent_tweet_id": "2120988253021176181",
+        "name": "Kazima",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1834826221987020800/t49OqIUx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11649,
+          "following_count": 19,
+          "like_count": 11,
+          "listed_count": 23,
+          "media_count": 53,
+          "tweet_count": 75
+        },
+        "url": "",
+        "username": "KazimasX",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

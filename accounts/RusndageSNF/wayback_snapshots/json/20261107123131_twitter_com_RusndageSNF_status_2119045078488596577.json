@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118791564226879488",
+        "3_2118791564260503552"
+      ],
+      "media_source_tweet_id": [
+        "2118791571306901729",
+        "2118791571306901729"
+      ]
+    },
+    "author_id": "1236317911431536640",
+    "conversation_id": "2119045078488596577",
+    "created_at": "2026-11-07T12:31:31.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T13:31:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119045078488596577"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1418942200457662477",
+          "start": 3,
+          "username": "Rikka_Ela"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sYi1VRfPXA",
+          "end": 78,
+          "expanded_url": "https://x.com/Rikka_Ela/status/2118791571306901729/photo/1",
+          "media_key": "3_2118791564226879488",
+          "start": 55,
+          "url": "https://t.co/sYi1VRfPXA"
+        },
+        {
+          "display_url": "pic.x.com/sYi1VRfPXA",
+          "end": 78,
+          "expanded_url": "https://x.com/Rikka_Ela/status/2118791571306901729/photo/1",
+          "media_key": "3_2118791564260503552",
+          "start": 55,
+          "url": "https://t.co/sYi1VRfPXA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119045078488596577",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118791564226879488"
+      },
+      {
+        "media_key": "3_2118791564260503552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118791571306901729",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Rikka_Ela: 你终于醒啦，我们一起去吃打抛饭吧…..\n明天就手术了…..午饭之后就要禁食咯～ https://t.co/sYi1VRfPXA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118791564226879488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWd1s6rWYAAOJm4.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118791564260503552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWd1s6zXcAAfO4d.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118791564226879488",
+            "3_2118791564260503552"
+          ],
+          "media_source_tweet_id": [
+            "2118791571306901729",
+            "2118791571306901729"
+          ]
+        },
+        "author_id": "1236317911431536640",
+        "conversation_id": "2119045078488596577",
+        "created_at": "2026-11-07T12:31:31.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:31:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119045078488596577"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1418942200457662477",
+              "start": 3,
+              "username": "Rikka_Ela"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sYi1VRfPXA",
+              "end": 78,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2118791571306901729/photo/1",
+              "media_key": "3_2118791564226879488",
+              "start": 55,
+              "url": "https://t.co/sYi1VRfPXA"
+            },
+            {
+              "display_url": "pic.x.com/sYi1VRfPXA",
+              "end": 78,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2118791571306901729/photo/1",
+              "media_key": "3_2118791564260503552",
+              "start": 55,
+              "url": "https://t.co/sYi1VRfPXA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119045078488596577",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118791564226879488"
+          },
+          {
+            "media_key": "3_2118791564260503552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118791571306901729",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Rikka_Ela: 你终于醒啦，我们一起去吃打抛饭吧…..\n明天就手术了…..午饭之后就要禁食咯～ https://t.co/sYi1VRfPXA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118791564226879488",
+            "3_2118791564260503552"
+          ]
+        },
+        "author_id": "1418942200457662477",
+        "conversation_id": "2118791571306901729",
+        "created_at": "2026-11-06T19:44:10.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T20:44:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118791571306901729"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sYi1VRfPXA",
+              "end": 63,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2118791571306901729/photo/1",
+              "media_key": "3_2118791564226879488",
+              "start": 40,
+              "url": "https://t.co/sYi1VRfPXA"
+            },
+            {
+              "display_url": "pic.x.com/sYi1VRfPXA",
+              "end": 63,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2118791571306901729/photo/1",
+              "media_key": "3_2118791564260503552",
+              "start": 40,
+              "url": "https://t.co/sYi1VRfPXA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118791571306901729",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118791564226879488"
+          },
+          {
+            "media_key": "3_2118791564260503552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 4312,
+          "like_count": 133,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "你终于醒啦，我们一起去吃打抛饭吧…..\n明天就手术了…..午饭之后就要禁食咯～ https://t.co/sYi1VRfPXA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2119045078488596577",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2392,
+          "following_count": 1138,
+          "like_count": 31783,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6499
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2119019004480127265",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7649,
+          "following_count": 3820,
+          "like_count": 89374,
+          "listed_count": 9,
+          "media_count": 522,
+          "tweet_count": 11130
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

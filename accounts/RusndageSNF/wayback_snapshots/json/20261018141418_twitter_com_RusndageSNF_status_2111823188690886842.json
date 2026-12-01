@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2111823188690886842",
+    "created_at": "2026-10-18T14:14:18.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:14:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111823188690886842"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "854718576539844608",
+          "start": 3,
+          "username": "MrPingChecks"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111823188690886842",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 61
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111687767264731454",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MrPingChecks: 批评讽刺 DeepSeek\"蒸馏\"的现象，是人类科技史上最大的黑色幽默。\n\nDeepSeek 前年搞开源周，一周五天，FlashMLA、DeepEP、DeepGEMM、DualPipe、3FS，训练和推理的底层代码一天放一个；R1…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2111823188690886842",
+        "created_at": "2026-10-18T14:14:18.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:14:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111823188690886842"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "854718576539844608",
+              "start": 3,
+              "username": "MrPingChecks"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111823188690886842",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 61
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111687767264731454",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MrPingChecks: 批评讽刺 DeepSeek\"蒸馏\"的现象，是人类科技史上最大的黑色幽默。\n\nDeepSeek 前年搞开源周，一周五天，FlashMLA、DeepEP、DeepGEMM、DualPipe、3FS，训练和推理的底层代码一天放一个；R1…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "854718576539844608",
+        "conversation_id": "2111687767264731454",
+        "created_at": "2026-10-18T05:16:11.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T06:16:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111687767264731454"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Farewe1ll/stat…",
+              "end": 139,
+              "expanded_url": "https://twitter.com/Farewe1ll/status/2111500162803867758",
+              "start": 116,
+              "url": "https://t.co/43MQIjWRVZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111687767264731454",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "批评讽刺 DeepSeek\"蒸馏\"的现象，是人类科技史上最大的黑色幽默。\n\nDeepSeek 前年搞开源周，一周五天，FlashMLA、DeepEP、DeepGEMM、DualPipe、3FS，训练和推理的底层代码一天放一个；R1 的论文把训练方法写得清清楚楚，上了《自然》封面，是第一个过同行评审的主流大模型；去年最后一天梁文锋亲自署名发 mHC 新架构论文，后来直接用在 V4 上。整个模型权重扔网上，随便你微调、继续训练、拆了魔改，从来没见哪家开源公司出来骂过。\n\n天天跳脚骂街的都是什么货色？OpenAI 自己偷纽约时报数据被告到现在，转头给美国国会写备忘录告 DeepSeek 的状。Anthropic 更绝，去年刚因为从盗版网站下了几十万本书，掏了 15 亿美元跟作者和解，今年就点名 DeepSeek蒸馏他数据。\n\n闭源模型靠“蒸馏”全世界盗版数据才有的先发优势，如今卖 API（还肆意降智封号缩水）大赚黑心钱，现在却满世界贼喊抓贼。道德水平略低于旧社会黑市销赃的二道贩子。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 91,
+          "impression_count": 58339,
+          "like_count": 905,
+          "quote_count": 12,
+          "reply_count": 53,
+          "retweet_count": 61
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111500162803867758",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "批评讽刺 DeepSeek\"蒸馏\"的现象，是人类科技史上最大的黑色幽默。\n\nDeepSeek 前年搞开源周，一周五天，FlashMLA、DeepEP、DeepGEMM、DualPipe、3FS，训练和推理的底层代码一天放一个；R1 https://t.co/43MQIjWRVZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2111823188690886842",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2387,
+          "following_count": 1130,
+          "like_count": 31498,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6432
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-19T15:29:23.000Z",
+        "description": "Finance gurus make a lot of calls. I check them. 🧾\n15 年一级投资从业，重度信息洁癖\n分享金融、科技、地缘干货",
+        "id": "854718576539844608",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111819682806374876",
+        "name": "Mr. Ping",
+        "pinned_tweet_id": "2109197707843928111",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/854718576539844608/1792166501",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105259117766156288/TvRtQHXq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4148,
+          "following_count": 844,
+          "like_count": 678,
+          "listed_count": 39,
+          "media_count": 117,
+          "tweet_count": 909
+        },
+        "url": "",
+        "username": "MrPingChecks",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

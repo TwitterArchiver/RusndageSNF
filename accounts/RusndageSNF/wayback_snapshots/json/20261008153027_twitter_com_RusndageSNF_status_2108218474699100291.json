@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2108053146375442808",
+    "created_at": "2026-10-08T15:30:27.000Z",
+    "display_text_range": [
+      10,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T16:30:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108218474699100291"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1391080697037656064",
+          "start": 0,
+          "username": "Web3Feng"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108218474699100291",
+    "in_reply_to_user_id": "1391080697037656064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108053146375442808",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Web3Feng 你要知道每个客户有不同的标准的，同一个代工厂生产出来的东西质量可能因为不同的标准导致最终成果天差地别"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2108053146375442808",
+        "created_at": "2026-10-08T15:30:27.000Z",
+        "display_text_range": [
+          10,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T16:30:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108218474699100291"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1391080697037656064",
+              "start": 0,
+              "username": "Web3Feng"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108218474699100291",
+        "in_reply_to_user_id": "1391080697037656064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108053146375442808",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Web3Feng 你要知道每个客户有不同的标准的，同一个代工厂生产出来的东西质量可能因为不同的标准导致最终成果天差地别"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1391080697037656064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          }
+        ],
+        "conversation_id": "2108053146375442808",
+        "created_at": "2026-10-08T04:33:30.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T05:33:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108053146375442808"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/_forab/status/…",
+              "end": 161,
+              "expanded_url": "https://twitter.com/_forab/status/2108013424148164637",
+              "start": 138,
+              "url": "https://t.co/hIdddggDo7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108053146375442808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "其实想嘲讽下尊界刹车踩断，发现我踏马开的蔚来，以前也是江淮的工厂，同源的。算了。\n\n不过不太理解尊界放个咖啡机有叼用，我家快三万块的全自动西门子咖啡机，做出来的都不如瑞幸。更别说车载咖啡机出品有多垃圾了。\n\n冷知识：瑞幸咖啡机都十多万一套的。Mstand 这种二三十万一套。\n\n新能源整车在就是个垃圾行业，互黑，天天对骂。营销吹牛逼。\n\n这行业目前没有见到任何反转，但是电池是个好行业。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 92894,
+          "like_count": 108,
+          "quote_count": 0,
+          "reply_count": 43,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108013424148164637",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实想嘲讽下尊界刹车踩断，发现我踏马开的蔚来，以前也是江淮的工厂，同源的。算了。\n\n不过不太理解尊界放个咖啡机有叼用，我家快三万块的全自动西门子咖啡机，做出来的都不如瑞幸。更别说车载咖啡机出品有多垃圾了。\n\n冷知识：瑞幸咖啡机都十多万一套的。Mstand 这种二三十万一套。 https://t.co/hIdddggDo7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2108218474699100291",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2388,
+          "following_count": 1122,
+          "like_count": 31360,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6372
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2094946347904278534/znllgEr8_bigger.jpg",
+          "description": "Entropy Markets",
+          "url": "https://twitter.com/entropymarkets",
+          "user_id": [
+            "2086182852610109440"
+          ]
+        },
+        "created_at": "2021-05-08T17:21:08.000Z",
+        "description": "梭哈不是鲁莽，而是精心策划的辉煌！\n📈敬告: 本人言论均为网上冲浪，不构成任何投资建议。",
+        "id": "1391080697037656064",
+        "is_identity_verified": false,
+        "location": "The Dark Forest",
+        "most_recent_tweet_id": "2108217701118456174",
+        "name": "风无向🦅",
+        "pinned_tweet_id": "1970802539613635001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1391080697037656064/1639502612",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909546559332884480/u29g-t22_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86277,
+          "following_count": 1758,
+          "like_count": 6711,
+          "listed_count": 1932,
+          "media_count": 1727,
+          "tweet_count": 19239
+        },
+        "url": "",
+        "username": "Web3Feng",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2108508721781633089",
+    "created_at": "2026-10-09T12:51:37.000Z",
+    "display_text_range": [
+      10,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T13:51:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108540890457440395"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1279731337578967040",
+          "start": 0,
+          "username": "leto_bao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108540890457440395",
+    "in_reply_to_user_id": "1279731337578967040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108508721781633089",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@leto_bao 他们不也是因为最近要上市才发的吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2108508721781633089",
+        "created_at": "2026-10-09T12:51:37.000Z",
+        "display_text_range": [
+          10,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T13:51:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108540890457440395"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1279731337578967040",
+              "start": 0,
+              "username": "leto_bao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108540890457440395",
+        "in_reply_to_user_id": "1279731337578967040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108508721781633089",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@leto_bao 他们不也是因为最近要上市才发的吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1279731337578967040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          }
+        ],
+        "conversation_id": "2108508721781633089",
+        "created_at": "2026-10-09T10:43:48.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T11:43:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108508721781633089"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108508721781633089",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 71646,
+          "like_count": 659,
+          "quote_count": 2,
+          "reply_count": 30,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "其实懂车帝面对这个事情有四个选择：\n\nA. 假装不知道，让这个车流入市场\nB. 去找华为敲诈一笔\nC. 素材拍好先不发，等出事死人了再发\nD. 在汽车刚上市影响最小的时候曝光\n\n懂车帝选择了最善良的一个"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2108540890457440395",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2386,
+          "following_count": 1123,
+          "like_count": 31385,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6380
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-05T10:58:44.000Z",
+        "description": "跟华尔街拼了！\nleto@proairos.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/MCc9GwknUB",
+                "end": 23,
+                "expanded_url": "https://discord.gg/MCc9GwknUB",
+                "start": 0,
+                "url": "https://t.co/dIx6Zus3pw"
+              }
+            ]
+          }
+        },
+        "id": "1279731337578967040",
+        "is_identity_verified": false,
+        "location": "500 m",
+        "most_recent_tweet_id": "2108520239642358001",
+        "name": "Leto Bao",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1279731337578967040/1625762423",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1404826880168005632/7isxeHVq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 93373,
+          "following_count": 148,
+          "like_count": 1964,
+          "listed_count": 521,
+          "media_count": 151,
+          "tweet_count": 753
+        },
+        "url": "https://t.co/dIx6Zus3pw",
+        "username": "leto_bao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

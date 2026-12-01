@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2111893226869182586",
+    "created_at": "2026-10-19T11:28:09.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T12:28:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112143764664029562"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1056214680212004864",
+          "start": 0,
+          "username": "Stentric_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112143764664029562",
+    "in_reply_to_user_id": "1056214680212004864",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111893226869182586",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Stentric_ 11000"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2111893222116954113",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7zsjvWEAE4uWc.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2111893226869182586",
+        "created_at": "2026-10-19T11:28:09.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:28:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112143764664029562"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1056214680212004864",
+              "start": 0,
+              "username": "Stentric_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112143764664029562",
+        "in_reply_to_user_id": "1056214680212004864",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111893226869182586",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Stentric_ 11000"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111893222116954113"
+          ]
+        },
+        "author_id": "1056214680212004864",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1292818086488203264",
+              "name": "Fall Guys"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1292818086488203264",
+              "name": "Fall Guys"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898017464549376",
+              "name": "Multiplayer games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899973419499548",
+              "name": "Battle royale games"
+            }
+          }
+        ],
+        "conversation_id": "2111893226869182586",
+        "created_at": "2026-10-18T18:52:37.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T19:52:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111893226869182586"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/T6v37Rqm2B",
+              "end": 65,
+              "expanded_url": "https://x.com/Stentric_/status/2111893226869182586/photo/1",
+              "media_key": "3_2111893222116954113",
+              "start": 42,
+              "url": "https://t.co/T6v37Rqm2B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111893226869182586",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111893222116954113"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2386,
+          "like_count": 59,
+          "quote_count": 0,
+          "reply_count": 34,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "how many crowns do you have in fall guys? https://t.co/T6v37Rqm2B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2112143764664029562",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2385,
+          "following_count": 1126,
+          "like_count": 31513,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6435
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-27T16:02:58.000Z",
+        "description": "👑 Yo it's me Stentric, this is my main X account.\nCheck out my new podcast: https://t.co/nCCcs0wxjK\n📧 Business Inquiries: stentricstudios@gmail.com",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@Stencast",
+                "end": 99,
+                "expanded_url": "https://www.youtube.com/@Stencast",
+                "start": 76,
+                "url": "https://t.co/nCCcs0wxjK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@Stentric",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@Stentric",
+                "start": 0,
+                "url": "https://t.co/7w9UQ78Bs0"
+              }
+            ]
+          }
+        },
+        "id": "1056214680212004864",
+        "is_identity_verified": true,
+        "location": "NYC",
+        "most_recent_tweet_id": "2112115700626313292",
+        "name": "Stentric",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1056214680212004864/1792365700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111960405941596160/VF2VKkpU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5650,
+          "following_count": 200,
+          "like_count": 182,
+          "listed_count": 14,
+          "media_count": 84,
+          "tweet_count": 305
+        },
+        "url": "https://t.co/7w9UQ78Bs0",
+        "username": "Stentric_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

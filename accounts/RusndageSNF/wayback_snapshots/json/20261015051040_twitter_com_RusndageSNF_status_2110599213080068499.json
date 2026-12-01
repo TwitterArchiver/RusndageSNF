@@ -1,0 +1,382 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2110599213080068499",
+    "created_at": "2026-10-15T05:10:40.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T06:10:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110599213080068499"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/team__spirit/s…",
+          "end": 61,
+          "expanded_url": "https://twitter.com/team__spirit/status/2110389864760066100",
+          "start": 38,
+          "url": "https://t.co/Q7aL8IzU7e"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110599213080068499",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110389864760066100",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "绿龙这波公关简直糟糕透了，既得罪了中国大陆的玩家，也得罪了非中国大陆的玩家 https://t.co/Q7aL8IzU7e"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1100,
+        "media_key": "3_2110389742009266176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUmcSf4XMAAVWjX.jpg",
+        "width": 1100
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2110599213080068499",
+        "created_at": "2026-10-15T05:10:40.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T06:10:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110599213080068499"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/team__spirit/s…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/team__spirit/status/2110389864760066100",
+              "start": 38,
+              "url": "https://t.co/Q7aL8IzU7e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110599213080068499",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110389864760066100",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "绿龙这波公关简直糟糕透了，既得罪了中国大陆的玩家，也得罪了非中国大陆的玩家 https://t.co/Q7aL8IzU7e"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110389742009266176"
+          ]
+        },
+        "author_id": "3814210037",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Team Spirit (Esports)",
+              "id": "1037442343555620864",
+              "name": "Team Spirit "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "description": "Team Spirit (Esports)",
+              "id": "1037442343555620864",
+              "name": "Team Spirit "
+            }
+          }
+        ],
+        "conversation_id": "2110389864760066100",
+        "created_at": "2026-10-14T15:18:47.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T16:18:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110389864760066100"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YZJ2qMe5qi",
+              "end": 23,
+              "expanded_url": "https://x.com/Team__Spirit/status/2110389864760066100/photo/1",
+              "media_key": "3_2110389742009266176",
+              "start": 0,
+              "url": "https://t.co/YZJ2qMe5qi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110389864760066100",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2110389742009266176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 190,
+          "impression_count": 818807,
+          "like_count": 2106,
+          "quote_count": 116,
+          "reply_count": 647,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/YZJ2qMe5qi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2110599213080068499",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2380,
+          "following_count": 1123,
+          "like_count": 31421,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6405
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-09-29T11:45:29.000Z",
+        "description": "Home of @Team__Spirit CS | #SPIRITED | Major ‘24 Winners 🏆\n@TSQuest_TDC | @TSpirit_Stories | @TSpirit_Dota2 | @TSpirit_Academy | @TSpirit_MLBB | @TSpiritChess",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 36,
+                "start": 27,
+                "tag": "SPIRITED"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "Team__Spirit"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "TSQuest_TDC"
+              },
+              {
+                "end": 90,
+                "start": 74,
+                "username": "TSpirit_Stories"
+              },
+              {
+                "end": 107,
+                "start": 93,
+                "username": "TSpirit_Dota2"
+              },
+              {
+                "end": 126,
+                "start": 110,
+                "username": "TSpirit_Academy"
+              },
+              {
+                "end": 142,
+                "start": 129,
+                "username": "TSpirit_MLBB"
+              },
+              {
+                "end": 158,
+                "start": 145,
+                "username": "TSpiritChess"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "konect.gg/team_spirit",
+                "end": 23,
+                "expanded_url": "http://konect.gg/team_spirit",
+                "start": 0,
+                "url": "https://t.co/4L7hBOt7Ke"
+              }
+            ]
+          }
+        },
+        "id": "3814210037",
+        "is_identity_verified": false,
+        "location": "Serbia",
+        "most_recent_tweet_id": "2110389864760066100",
+        "name": "Team Spirit CS2",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3814210037/1789915508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087604047859617792/0BDWtssA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 249185,
+          "following_count": 1070,
+          "like_count": 16790,
+          "listed_count": 560,
+          "media_count": 26834,
+          "tweet_count": 34743
+        },
+        "url": "https://t.co/4L7hBOt7Ke",
+        "username": "Team__Spirit",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

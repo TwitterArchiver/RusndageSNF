@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2123355679398216106",
+    "created_at": "2026-11-19T14:41:23.000Z",
+    "display_text_range": [
+      16,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T15:41:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123426414338928900"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1561753484512612353",
+          "start": 0,
+          "username": "Moutai_H_Maple"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123426414338928900",
+    "in_reply_to_user_id": "1561753484512612353",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123355679398216106",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Moutai_H_Maple Lucia真的很好看欸"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1583,
+        "media_key": "3_2123355638566961153",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXestAibQAEnKSx.jpg",
+        "width": 1048
+      },
+      {
+        "height": 1574,
+        "media_key": "3_2123355658770890752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXesuLzawAAbSu5.jpg",
+        "width": 960
+      },
+      {
+        "height": 776,
+        "media_key": "3_2123355672486232064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXesu-5aQAAqFP3.jpg",
+        "width": 540
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2123355679398216106",
+        "created_at": "2026-11-19T14:41:23.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T15:41:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123426414338928900"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1561753484512612353",
+              "start": 0,
+              "username": "Moutai_H_Maple"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123426414338928900",
+        "in_reply_to_user_id": "1561753484512612353",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123355679398216106",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Moutai_H_Maple Lucia真的很好看欸"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123355638566961153",
+            "3_2123355658770890752",
+            "3_2123355672486232064"
+          ]
+        },
+        "author_id": "1561753484512612353",
+        "conversation_id": "2123355679398216106",
+        "created_at": "2026-11-19T10:00:18.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T10:58:38.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123355258869190773",
+          "2123355355447169055",
+          "2123355679398216106"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sAn9By1jcc",
+              "end": 162,
+              "expanded_url": "https://x.com/Moutai_H_Maple/status/2123355679398216106/photo/1",
+              "media_key": "3_2123355638566961153",
+              "start": 139,
+              "url": "https://t.co/sAn9By1jcc"
+            },
+            {
+              "display_url": "pic.x.com/sAn9By1jcc",
+              "end": 162,
+              "expanded_url": "https://x.com/Moutai_H_Maple/status/2123355679398216106/photo/2",
+              "media_key": "3_2123355658770890752",
+              "start": 139,
+              "url": "https://t.co/sAn9By1jcc"
+            },
+            {
+              "display_url": "pic.x.com/sAn9By1jcc",
+              "end": 162,
+              "expanded_url": "https://x.com/Moutai_H_Maple/status/2123355679398216106/photo/3",
+              "media_key": "3_2123355672486232064",
+              "start": 139,
+              "url": "https://t.co/sAn9By1jcc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123355679398216106",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123355638566961153"
+          },
+          {
+            "media_key": "3_2123355658770890752"
+          },
+          {
+            "media_key": "3_2123355672486232064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "当整个人类社会深陷在切实的暴力和群体仇恨，社会秩序已经显得非常脆弱时，你的所有艺术性表达都要经过政治上和群众的二次审视检验。\n\n一切艺术表达都会被认为是政治表达。\n\n大白话讲，如果人类社会再失序一点，gta7的时候可能就不允许随意抢劫和杀人了，甚至当众展示暴力本身就相当敏感。\n\n就我来看，玩家试图去情绪化指责r星搞dei，以及这款游戏确实在暴力表达上越来越谨小慎微，以及仍有玩家能通过虚拟内容表达对现实中某一群体的仇恨言论。\n这些能同时发生，就说明讨论已经脱离事情本身。\n\n一言以蔽之：这个时代就不适合搞艺术创作。\n\n这几年国内那种《我的英雄学院》、《名侦探柯南》等相关争议性事件都不是个例。只是比较突出而已，事实上所有的作品都在经受群众的二次审查。\n\n而且当代创作者实际上也越来越容易被揣测创作意图。\n\n人们不会追问你的故事逻辑和角色的刻画是否真实，而是忙着追问：你通过这部作品想宣扬什么？批判什么？为什么你专写这个不写别的？\n\n再进一步的说，当这种审查变成群体霸凌的时候。那么是非就不是这部作品和作者本身能决定的，而是大家必须要借个钟馗打鬼。\n\n一个可能比较抽象的例子，主要是因为刚刚看到：\n\n我不知道有没有00后看过《铠甲勇士》，2009年的国产特摄，快20年了。\n\n我看不少现在小孩还有看的，一些小学初中的孩子。\n\n然后我居然看到很多人会因为里面一个反派洗白角色吵架，就那个西钊的角色。这个角色就是很经典的被反派拐走养大洗脑，最后投奔正义阵营的，在邪恶组织里被虐待，到了正义阵营又被排挤的苦黄连。\n\n我小时候看剧的时候都是比较心疼这种角色，结果我看现在评论区一群小孩因为他为邪恶方做事的时候，打了人民警察。\n\n说他袭警，应该直接送监狱去，不应该加入正义团队。我都惊了，，，现在孩子也太有“正义感”和法律意识了。\n\n然后说什么“狗钊是杀人犯，袭警，洗白三观不正。”。然后跑去霸凌和辱骂喜欢这个角色的同龄小孩。\n\n然后我突然就好像看到了很多类似的事（比如你茅置顶的那个单推角色）\n\n不少一些游戏区的老up，就是我小时候看的那批。14年、15年的，那些老二次元。\n他们的评价就是不觉得这类角色有什么问题，甚至觉得很套路。\n这种被反派洗脑，后来了解真相后为正派做事。这种人设在古早日漫，甚至古早国漫都是很常见的，而且都人气很高。\n\n所以直播间提到说这类灰色人物有节奏，他们的反应是：为什么这值得有节奏？为什么要那么正确？\n\n我也不明白为什么现在人都那么“正确”：不是单纯说欧美政治正确，也包括中国“反政治正确”的正确。\n\n人们看故事，一定要审查作者读者的写作目的。\n\n而打着“正确”的旗号，实际表现基本上就是霸凌啊。因为我说你不够“正确”给你扣帽子，你就必须被我侮辱。\n\n这也是很多探讨校园霸凌和网络暴力的题材很少碰的：就是很多被霸凌的人，就是不够“正确”。\n\n很多霸凌和孤立，有时候就是建立在人们觉得自己在行使正义，当英雄，而非是认为自己正在作恶。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 7862,
+          "like_count": 116,
+          "quote_count": 3,
+          "reply_count": 11,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "当整个人类社会深陷在切实的暴力和群体仇恨，社会秩序已经显得非常脆弱时，你的所有艺术性表达都要经过政治上和群众的二次审视检验。\n\n一切艺术表达都会被认为是政治表达。\n\n大白话讲，如果人类社会再失序一点，gta7的时候可能就不允许随意抢劫和杀人了，甚至当众展示暴力本身就相当敏感。 https://t.co/sAn9By1jcc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2123426414338928900",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2395,
+          "following_count": 1142,
+          "like_count": 31916,
+          "listed_count": 7,
+          "media_count": 599,
+          "tweet_count": 6565
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T16:34:03.000Z",
+        "description": "男同性恋，弗萨克帝国留学生｜学徒途径，由占卜家跳转的旅法师｜本体是土豆猫｜「七叶寂照秘密主」坐下最忠诚的星之天使",
+        "id": "1561753484512612353",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2123424036726460866",
+        "name": "茅茅taiiiiii",
+        "pinned_tweet_id": "2115624208231457256",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561753484512612353/1757178668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090202101708382208/2SwrHCYr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2522,
+          "following_count": 361,
+          "like_count": 2745,
+          "listed_count": 3,
+          "media_count": 707,
+          "tweet_count": 3628
+        },
+        "url": "",
+        "username": "Moutai_H_Maple",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

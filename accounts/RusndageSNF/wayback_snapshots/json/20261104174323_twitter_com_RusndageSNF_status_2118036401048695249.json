@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2118036024395973101",
+    "created_at": "2026-11-04T17:43:23.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T18:43:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118036401048695249"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2118036401048695249",
+    "in_reply_to_user_id": "1236317911431536640",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118036024395973101",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "但是你点那个“使用千问”就能改了，不知道是他还没做好还是怎么样？按理来说不应该这么敏感肌啊，国内的AI都不太在乎这点"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118036016703655936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTGiQ0a0AAUbrH.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118036016678449152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTGiQuaMAAkZZR.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118036016691089408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTGiQxbEAAAJ5j.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118036016695328768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTGiQybwAArO6Z.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2118036024395973101",
+        "created_at": "2026-11-04T17:43:23.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:43:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118036401048695249"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118036401048695249",
+        "in_reply_to_user_id": "1236317911431536640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118036024395973101",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "但是你点那个“使用千问”就能改了，不知道是他还没做好还是怎么样？按理来说不应该这么敏感肌啊，国内的AI都不太在乎这点"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118036016703655936",
+            "3_2118036016678449152",
+            "3_2118036016691089408",
+            "3_2118036016695328768"
+          ]
+        },
+        "author_id": "1236317911431536640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10044903039",
+              "name": "Apple - iOS"
+            }
+          }
+        ],
+        "conversation_id": "2118036024395973101",
+        "created_at": "2026-11-04T17:41:54.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:41:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118036024395973101"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/21tSXMMvXa",
+              "end": 48,
+              "expanded_url": "https://x.com/RusndageSNF/status/2118036024395973101/photo/1",
+              "media_key": "3_2118036016703655936",
+              "start": 25,
+              "url": "https://t.co/21tSXMMvXa"
+            },
+            {
+              "display_url": "pic.x.com/21tSXMMvXa",
+              "end": 48,
+              "expanded_url": "https://x.com/RusndageSNF/status/2118036024395973101/photo/1",
+              "media_key": "3_2118036016678449152",
+              "start": 25,
+              "url": "https://t.co/21tSXMMvXa"
+            },
+            {
+              "display_url": "pic.x.com/21tSXMMvXa",
+              "end": 48,
+              "expanded_url": "https://x.com/RusndageSNF/status/2118036024395973101/photo/1",
+              "media_key": "3_2118036016691089408",
+              "start": 25,
+              "url": "https://t.co/21tSXMMvXa"
+            },
+            {
+              "display_url": "pic.x.com/21tSXMMvXa",
+              "end": 48,
+              "expanded_url": "https://x.com/RusndageSNF/status/2118036024395973101/photo/1",
+              "media_key": "3_2118036016695328768",
+              "start": 25,
+              "url": "https://t.co/21tSXMMvXa"
+            },
+            {
+              "display_url": "x.com/queerlawwatchc…",
+              "end": 72,
+              "expanded_url": "https://twitter.com/queerlawwatchcn/status/2117893204162781343",
+              "start": 49,
+              "url": "https://t.co/CferiUUj8f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118036024395973101",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118036016703655936"
+          },
+          {
+            "media_key": "3_2118036016678449152"
+          },
+          {
+            "media_key": "3_2118036016691089408"
+          },
+          {
+            "media_key": "3_2118036016695328768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117893204162781343",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "对了，我试了这个，国行的AI确实没法改写这些东西 https://t.co/21tSXMMvXa https://t.co/CferiUUj8f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2118036401048695249",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2390,
+          "following_count": 1135,
+          "like_count": 31717,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6485
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

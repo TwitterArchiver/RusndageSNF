@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2108192752529813861",
+    "created_at": "2026-10-09T11:29:03.000Z",
+    "display_text_range": [
+      12,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T12:29:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108520110524919883"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1408060130285920257",
+          "start": 0,
+          "username": "Akiraoo3i5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108520110524919883",
+    "in_reply_to_user_id": "1408060130285920257",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108192752529813861",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Akiraoo3i5 其实我感觉穿啥都没人在意的，主要是颜值会影响这些，在学校里长得好看的穿跟麻袋的校服都很好看"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2108192752529813861",
+        "created_at": "2026-10-09T11:29:03.000Z",
+        "display_text_range": [
+          12,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T12:29:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108520110524919883"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1408060130285920257",
+              "start": 0,
+              "username": "Akiraoo3i5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108520110524919883",
+        "in_reply_to_user_id": "1408060130285920257",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108192752529813861",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Akiraoo3i5 其实我感觉穿啥都没人在意的，主要是颜值会影响这些，在学校里长得好看的穿跟麻袋的校服都很好看"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1408060130285920257",
+        "conversation_id": "2108192752529813861",
+        "created_at": "2026-10-08T13:48:15.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T14:48:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108192752529813861"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108192752529813861",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 83,
+          "impression_count": 114882,
+          "like_count": 6736,
+          "quote_count": 10,
+          "reply_count": 181,
+          "retweet_count": 251
+        },
+        "reply_settings": "everyone",
+        "text": "穿衣自由应该是 允许我穿着洗到发白的裤子 短一截的裤子 皱皱的上衣 领口垮掉的上衣 不够保暖的外套 不流行的衣服 没有牌子的衣服 然后没有人去取笑、嘲笑我 也没有人在意我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2108520110524919883",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2386,
+          "following_count": 1123,
+          "like_count": 31381,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6376
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-24T13:51:17.000Z",
+        "description": "自言自语 胡思乱想",
+        "id": "1408060130285920257",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2108518318630142183",
+        "name": "アキラ",
+        "pinned_tweet_id": "2104849940950532440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1408060130285920257/1784581126",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104849816446730240/p85zKIUT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153,
+          "following_count": 458,
+          "like_count": 6758,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 2092
+        },
+        "url": "",
+        "username": "Akiraoo3i5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2124168506010988590",
+    "created_at": "2026-11-21T15:50:11.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T16:50:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124168506010988590"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1711379187246731264",
+          "start": 3,
+          "username": "sksosorg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124168506010988590",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 211
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123850921000231141",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sksosorg: 20 ноября — Международный день памяти трансгендерных людей.\n\nВ карточках рассказываем историю трех российских трансженщин, ко…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123850914263863296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlvJ2SWEAAdtqr.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123850914242936832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlvJ2NWwAA0uVB.jpg",
+        "width": 1638
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123850914247168000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlvJ2OXUAA3eci.jpg",
+        "width": 1638
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2124168506010988590",
+        "created_at": "2026-11-21T15:50:11.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:50:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124168506010988590"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1711379187246731264",
+              "start": 3,
+              "username": "sksosorg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124168506010988590",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 211
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123850921000231141",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sksosorg: 20 ноября — Международный день памяти трансгендерных людей.\n\nВ карточках рассказываем историю трех российских трансженщин, ко…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123850914263863296",
+            "3_2123850914242936832",
+            "3_2123850914247168000"
+          ]
+        },
+        "author_id": "1711379187246731264",
+        "conversation_id": "2123850921000231141",
+        "created_at": "2026-11-20T18:48:13.000Z",
+        "display_text_range": [
+          0,
+          184
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T19:48:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123850921000231141"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Qxqw9iROqM",
+              "end": 208,
+              "expanded_url": "https://x.com/sksosorg/status/2123850921000231141/photo/1",
+              "media_key": "3_2123850914263863296",
+              "start": 185,
+              "url": "https://t.co/Qxqw9iROqM"
+            },
+            {
+              "display_url": "pic.x.com/Qxqw9iROqM",
+              "end": 208,
+              "expanded_url": "https://x.com/sksosorg/status/2123850921000231141/photo/2",
+              "media_key": "3_2123850914242936832",
+              "start": 185,
+              "url": "https://t.co/Qxqw9iROqM"
+            },
+            {
+              "display_url": "pic.x.com/Qxqw9iROqM",
+              "end": 208,
+              "expanded_url": "https://x.com/sksosorg/status/2123850921000231141/photo/3",
+              "media_key": "3_2123850914247168000",
+              "start": 185,
+              "url": "https://t.co/Qxqw9iROqM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123850921000231141",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "3_2123850914263863296"
+          },
+          {
+            "media_key": "3_2123850914242936832"
+          },
+          {
+            "media_key": "3_2123850914247168000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 209,
+          "impression_count": 40841,
+          "like_count": 1695,
+          "quote_count": 6,
+          "reply_count": 22,
+          "retweet_count": 211
+        },
+        "reply_settings": "everyone",
+        "text": "20 ноября — Международный день памяти трансгендерных людей.\n\nВ карточках рассказываем историю трех российских трансженщин, которые умерли в лагерях в Нидерландах. \n\nПродолжение ниже ⬇️ https://t.co/Qxqw9iROqM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2124168506010988590",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2396,
+          "following_count": 1144,
+          "like_count": 31947,
+          "listed_count": 7,
+          "media_count": 599,
+          "tweet_count": 6588
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-09T13:53:26.000Z",
+        "description": "Помогаем ЛГБТК+ людям и членам их семей, оказавшимся в смертельной опасности на Северном Кавказе",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/sksosorg",
+                "end": 23,
+                "expanded_url": "https://t.me/sksosorg",
+                "start": 0,
+                "url": "https://t.co/az1vPCcTEN"
+              }
+            ]
+          }
+        },
+        "id": "1711379187246731264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123851142593495377",
+        "name": "Кризисная группа СК SOS",
+        "pinned_tweet_id": "1716370134707630574",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1711379187246731264/1696859897",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1841859420055080960/71mututj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 618,
+          "following_count": 8,
+          "like_count": 11,
+          "listed_count": 2,
+          "media_count": 140,
+          "tweet_count": 260
+        },
+        "url": "https://t.co/az1vPCcTEN",
+        "username": "sksosorg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2122768345745563908",
+    "created_at": "2026-11-17T19:06:27.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T20:06:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122768345745563908"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1260553941714186241",
+          "start": 3,
+          "username": "whyyoutouzhele"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/gbnek",
+          "end": 139,
+          "start": 121,
+          "url": "https://t.co/gbnek"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122768345745563908",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 75
+    },
+    "referenced_tweets": [
+      {
+        "id": "1920879114937889221",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @whyyoutouzhele: 5月9日(发布) 最近，沈阳职业技术学院发布公告，面向社会公开招聘专任教师一名，公告称，招聘对象为辽宁省第二届职业技能大赛，服务机器人应用技术操作赛项前三名。被网友质疑是萝卜岗：“看来黄巢干的是对的” https://t.co/gbnek…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1365,
+        "media_key": "3_1920878881281601538",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GqhVKk9W8AIr7NY.jpg",
+        "width": 1252
+      },
+      {
+        "height": 1365,
+        "media_key": "3_1920878891264339968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GqhVLKJbcAAR-Dn.jpg",
+        "width": 958
+      },
+      {
+        "height": 1365,
+        "media_key": "3_1920878900131102720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GqhVLrLbgAAYUTu.jpg",
+        "width": 804
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2122768345745563908",
+        "created_at": "2026-11-17T19:06:27.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:06:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122768345745563908"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1260553941714186241",
+              "start": 3,
+              "username": "whyyoutouzhele"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/gbnek",
+              "end": 139,
+              "start": 121,
+              "url": "https://t.co/gbnek"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122768345745563908",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 75
+        },
+        "referenced_tweets": [
+          {
+            "id": "1920879114937889221",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @whyyoutouzhele: 5月9日(发布) 最近，沈阳职业技术学院发布公告，面向社会公开招聘专任教师一名，公告称，招聘对象为辽宁省第二届职业技能大赛，服务机器人应用技术操作赛项前三名。被网友质疑是萝卜岗：“看来黄巢干的是对的” https://t.co/gbnek…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1920878881281601538",
+            "3_1920878891264339968",
+            "3_1920878900131102720"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "conversation_id": "1920879114937889221",
+        "created_at": "2025-05-09T16:30:43.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2025-05-09T17:30:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1920879114937889221"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gbnek3jiXK",
+              "end": 124,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/1920879114937889221/photo/1",
+              "media_key": "3_1920878881281601538",
+              "start": 101,
+              "url": "https://t.co/gbnek3jiXK"
+            },
+            {
+              "display_url": "pic.x.com/gbnek3jiXK",
+              "end": 124,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/1920879114937889221/photo/2",
+              "media_key": "3_1920878891264339968",
+              "start": 101,
+              "url": "https://t.co/gbnek3jiXK"
+            },
+            {
+              "display_url": "pic.x.com/gbnek3jiXK",
+              "end": 124,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/1920879114937889221/photo/3",
+              "media_key": "3_1920878900131102720",
+              "start": 101,
+              "url": "https://t.co/gbnek3jiXK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1920879114937889221",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_1920878881281601538"
+          },
+          {
+            "media_key": "3_1920878891264339968"
+          },
+          {
+            "media_key": "3_1920878900131102720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 135,
+          "impression_count": 330753,
+          "like_count": 897,
+          "quote_count": 7,
+          "reply_count": 166,
+          "retweet_count": 75
+        },
+        "reply_settings": "everyone",
+        "text": "5月9日(发布) 最近，沈阳职业技术学院发布公告，面向社会公开招聘专任教师一名，公告称，招聘对象为辽宁省第二届职业技能大赛，服务机器人应用技术操作赛项前三名。被网友质疑是萝卜岗：“看来黄巢干的是对的” https://t.co/gbnek3jiXK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2122768345745563908",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2397,
+          "following_count": 1143,
+          "like_count": 31900,
+          "listed_count": 7,
+          "media_count": 599,
+          "tweet_count": 6552
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2122766724818702545",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2118923070316687423",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2284986,
+          "following_count": 1083,
+          "like_count": 10773,
+          "listed_count": 8977,
+          "media_count": 57088,
+          "tweet_count": 64537
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

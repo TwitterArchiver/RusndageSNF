@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2108963336964702422",
+    "created_at": "2026-10-11T15:11:51.000Z",
+    "display_text_range": [
+      16,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T16:11:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109300954072068581"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "3255332946",
+          "start": 0,
+          "username": "NintendoDoomed"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109300954072068581",
+    "in_reply_to_user_id": "3255332946",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108963336964702422",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NintendoDoomed 因为如果只是上班的话开奥迪A3就很足够了，为什么还要买不好买的柯尼塞格？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2108963336964702422",
+        "created_at": "2026-10-11T15:11:51.000Z",
+        "display_text_range": [
+          16,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:11:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109300954072068581"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "3255332946",
+              "start": 0,
+              "username": "NintendoDoomed"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109300954072068581",
+        "in_reply_to_user_id": "3255332946",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108963336964702422",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NintendoDoomed 因为如果只是上班的话开奥迪A3就很足够了，为什么还要买不好买的柯尼塞格？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3255332946",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2108963336964702422",
+        "created_at": "2026-10-10T16:50:16.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T17:50:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108963336964702422"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108963336964702422",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 101,
+          "impression_count": 165832,
+          "like_count": 617,
+          "quote_count": 7,
+          "reply_count": 120,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "一个有趣的观察\n\n全球 GPT-6 Luna 级别的 AI 基本免费用了\n\n然而在大模型最便宜的地方，14亿人使用最多的豆包依然仅提供 GPT-4 级别的服务\n\n为什么🧐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2109300954072068581",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2382,
+          "following_count": 1124,
+          "like_count": 31407,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6391
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-06-25T07:39:11.000Z",
+        "description": "I'm back",
+        "id": "3255332946",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109230074163818959",
+        "name": "妙蛙种子 | CapitalismLab",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3255332946/1746187837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1918276933923778560/OS8Fghr4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21030,
+          "following_count": 1241,
+          "like_count": 2865,
+          "listed_count": 676,
+          "media_count": 573,
+          "tweet_count": 2795
+        },
+        "url": "",
+        "username": "NintendoDoomed",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2122737540281090048"
+      ],
+      "media_source_tweet_id": [
+        "2122738531927756935"
+      ]
+    },
+    "author_id": "1236317911431536640",
+    "conversation_id": "2123335721008418888",
+    "created_at": "2026-11-19T08:41:00.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T09:41:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123335721008418888"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 27,
+          "start": 21,
+          "tag": "超かぐや姫"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2085648770595766272",
+          "start": 3,
+          "username": "pratice_tokuren"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4YzZwaYWsw",
+          "end": 68,
+          "expanded_url": "https://x.com/pratice_tokuren/status/2122738531927756935/photo/1",
+          "media_key": "16_2122737540281090048",
+          "start": 45,
+          "url": "https://t.co/4YzZwaYWsw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123335721008418888",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2122737540281090048"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 712
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122738531927756935",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pratice_tokuren: #超かぐや姫\n女友晚上发出RGB电竞光效怎么办 https://t.co/4YzZwaYWsw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1342,
+        "media_key": "16_2122737540281090048",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXV6i8_XQAAmPal.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXV6i8_XQAAmPal.mp4"
+          }
+        ],
+        "width": 1342
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2122737540281090048"
+          ],
+          "media_source_tweet_id": [
+            "2122738531927756935"
+          ]
+        },
+        "author_id": "1236317911431536640",
+        "conversation_id": "2123335721008418888",
+        "created_at": "2026-11-19T08:41:00.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:41:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123335721008418888"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 21,
+              "tag": "超かぐや姫"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2085648770595766272",
+              "start": 3,
+              "username": "pratice_tokuren"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4YzZwaYWsw",
+              "end": 68,
+              "expanded_url": "https://x.com/pratice_tokuren/status/2122738531927756935/photo/1",
+              "media_key": "16_2122737540281090048",
+              "start": 45,
+              "url": "https://t.co/4YzZwaYWsw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123335721008418888",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2122737540281090048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 712
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122738531927756935",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pratice_tokuren: #超かぐや姫\n女友晚上发出RGB电竞光效怎么办 https://t.co/4YzZwaYWsw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2122737540281090048"
+          ]
+        },
+        "author_id": "2085648770595766272",
+        "conversation_id": "2122738531927756935",
+        "created_at": "2026-11-17T17:07:59.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T18:07:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122738531927756935"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "超かぐや姫"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4YzZwaYWsw",
+              "end": 47,
+              "expanded_url": "https://x.com/pratice_tokuren/status/2122738531927756935/photo/1",
+              "media_key": "16_2122737540281090048",
+              "start": 24,
+              "url": "https://t.co/4YzZwaYWsw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122738531927756935",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2122737540281090048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 971,
+          "impression_count": 127802,
+          "like_count": 8908,
+          "quote_count": 8,
+          "reply_count": 36,
+          "retweet_count": 712
+        },
+        "reply_settings": "everyone",
+        "text": "#超かぐや姫\n女友晚上发出RGB电竞光效怎么办 https://t.co/4YzZwaYWsw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2123335721008418888",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2395,
+          "following_count": 1142,
+          "like_count": 31909,
+          "listed_count": 7,
+          "media_count": 599,
+          "tweet_count": 6562
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-07T08:55:24.000Z",
+        "description": "Some sort of bad joke lover.\n\nAye, aye, aye\nSharpen you butt, I am perching your ass\nAss, ass, ass\nThe Blarney Stone brings a tear to me ass",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "NeEdToPrAtIcE.sPaCe",
+                "end": 23,
+                "expanded_url": "http://NeEdToPrAtIcE.sPaCe",
+                "start": 0,
+                "url": "https://t.co/qENgy6vTXM"
+              }
+            ]
+          }
+        },
+        "id": "2085648770595766272",
+        "is_identity_verified": false,
+        "location": "アマテラス",
+        "most_recent_tweet_id": "2123294395860430997",
+        "name": "得練です",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085648770595766272/1786093307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085651468137160704/WCVeNKqC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 92,
+          "following_count": 114,
+          "like_count": 725,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 65
+        },
+        "url": "https://t.co/qENgy6vTXM",
+        "username": "pratice_tokuren",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

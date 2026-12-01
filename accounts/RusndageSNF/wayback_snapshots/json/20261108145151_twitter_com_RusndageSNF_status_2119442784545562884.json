@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2119372586182463843",
+    "created_at": "2026-11-08T14:51:51.000Z",
+    "display_text_range": [
+      9,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T15:51:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119442784545562884"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1406235619529936904",
+          "start": 0,
+          "username": "ZJChan1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119442784545562884",
+    "in_reply_to_user_id": "1406235619529936904",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119372586182463843",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ZJChan1 那也只能说明是家里人养的你，而不是国家养的你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2119372586182463843",
+        "created_at": "2026-11-08T14:51:51.000Z",
+        "display_text_range": [
+          9,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:51:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119442784545562884"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1406235619529936904",
+              "start": 0,
+              "username": "ZJChan1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119442784545562884",
+        "in_reply_to_user_id": "1406235619529936904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119372586182463843",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZJChan1 那也只能说明是家里人养的你，而不是国家养的你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1406235619529936904",
+        "conversation_id": "2119372586182463843",
+        "created_at": "2026-11-08T10:12:55.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T11:12:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119372586182463843"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jileshiyanshi/…",
+              "end": 110,
+              "expanded_url": "https://twitter.com/jileshiyanshi/status/2119311074159894860",
+              "start": 87,
+              "url": "https://t.co/0TNF7eqrfT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119372586182463843",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 91,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119311074159894860",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "小孩没工作不需要交收入所得税，消费税是企业交的转移到消费者头上，买东西的钱也是父母给的，就凭义务教育花的钱都比过年收的红包总和多这点还真没毛病，除非没有接受过九年义务教育。 https://t.co/0TNF7eqrfT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2119442784545562884",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2390,
+          "following_count": 1135,
+          "like_count": 31818,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6506
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-19T13:01:21.000Z",
+        "description": "上推看“纯美”，“巡猎”丰饶孽物，记录“虚构史学家”，是个假面“愚者”，欢迎“互”fo",
+        "id": "1406235619529936904",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2119418529267220526",
+        "name": "传奇虚构史学家啊哈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1406235619529936904/1710152600",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1767134195879645184/B_er0oE__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 171,
+          "following_count": 168,
+          "like_count": 395,
+          "listed_count": 6,
+          "media_count": 163,
+          "tweet_count": 9029
+        },
+        "url": "",
+        "username": "ZJChan1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123775468428251136"
+      ],
+      "media_source_tweet_id": [
+        "2123775480646307985"
+      ]
+    },
+    "author_id": "1236317911431536640",
+    "conversation_id": "2124168822316011763",
+    "created_at": "2026-11-21T15:51:27.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T16:51:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124168822316011763"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1433678976564662273",
+          "start": 3,
+          "username": "hsn8086"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4QMrToEGEC",
+          "end": 36,
+          "expanded_url": "https://x.com/hsn8086/status/2123775480646307985/photo/1",
+          "media_key": "3_2123775468428251136",
+          "start": 13,
+          "url": "https://t.co/4QMrToEGEC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124168822316011763",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2123775468428251136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 115
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123775480646307985",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hsn8086: https://t.co/4QMrToEGEC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2123775468428251136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkqiUpa0AAGGJc.jpg",
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123775468428251136"
+          ],
+          "media_source_tweet_id": [
+            "2123775480646307985"
+          ]
+        },
+        "author_id": "1236317911431536640",
+        "conversation_id": "2124168822316011763",
+        "created_at": "2026-11-21T15:51:27.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:51:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124168822316011763"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1433678976564662273",
+              "start": 3,
+              "username": "hsn8086"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4QMrToEGEC",
+              "end": 36,
+              "expanded_url": "https://x.com/hsn8086/status/2123775480646307985/photo/1",
+              "media_key": "3_2123775468428251136",
+              "start": 13,
+              "url": "https://t.co/4QMrToEGEC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124168822316011763",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2123775468428251136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 115
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123775480646307985",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hsn8086: https://t.co/4QMrToEGEC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123775468428251136"
+          ]
+        },
+        "author_id": "1433678976564662273",
+        "conversation_id": "2123775480646307985",
+        "created_at": "2026-11-20T13:48:27.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T14:48:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123775480646307985"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4QMrToEGEC",
+              "end": 23,
+              "expanded_url": "https://x.com/hsn8086/status/2123775480646307985/photo/1",
+              "media_key": "3_2123775468428251136",
+              "start": 0,
+              "url": "https://t.co/4QMrToEGEC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123775480646307985",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2123775468428251136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 29943,
+          "like_count": 1512,
+          "quote_count": 10,
+          "reply_count": 11,
+          "retweet_count": 115
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/4QMrToEGEC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2124168822316011763",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2396,
+          "following_count": 1144,
+          "like_count": 31948,
+          "listed_count": 7,
+          "media_count": 599,
+          "tweet_count": 6589
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-03T06:31:41.000Z",
+        "description": "你好, 我是hsn! 梗图: @hsn8086xe | 注: 推文内容仅供娱乐, 真假自辨!",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 15,
+                "username": "hsn8086xe"
+              }
+            ]
+          }
+        },
+        "id": "1433678976564662273",
+        "is_identity_verified": false,
+        "location": "Internet",
+        "most_recent_tweet_id": "2123981660052136098",
+        "name": "hsn",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1433678976564662273/1680328005",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039156167285538816/Ica6XIlY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120967,
+          "following_count": 1127,
+          "like_count": 51713,
+          "listed_count": 297,
+          "media_count": 24931,
+          "tweet_count": 35816
+        },
+        "url": "",
+        "username": "hsn8086",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

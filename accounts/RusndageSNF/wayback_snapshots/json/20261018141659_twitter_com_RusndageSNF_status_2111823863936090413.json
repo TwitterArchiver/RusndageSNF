@@ -1,0 +1,450 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2111553230908084269",
+    "created_at": "2026-10-18T14:16:59.000Z",
+    "display_text_range": [
+      24,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:16:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111823863936090413"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1003341736796672002",
+          "start": 0,
+          "username": "NotPaloIntel"
+        },
+        {
+          "end": 23,
+          "id": "1527875948133109761",
+          "start": 14,
+          "username": "FFA_Bean"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111823863936090413",
+    "in_reply_to_user_id": "1003341736796672002",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111553230908084269",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NotPaloIntel @FFA_Bean 至少有点新内容了，我已经不在乎是否是AI生成的东西了，最起码给点我们新内容吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2111552905169780736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2-LgUWwAAI8vG.jpg",
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2111553230908084269",
+        "created_at": "2026-10-18T14:16:59.000Z",
+        "display_text_range": [
+          24,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:16:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111823863936090413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1003341736796672002",
+              "start": 0,
+              "username": "NotPaloIntel"
+            },
+            {
+              "end": 23,
+              "id": "1527875948133109761",
+              "start": 14,
+              "username": "FFA_Bean"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111823863936090413",
+        "in_reply_to_user_id": "1003341736796672002",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111553230908084269",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NotPaloIntel @FFA_Bean 至少有点新内容了，我已经不在乎是否是AI生成的东西了，最起码给点我们新内容吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111552905169780736"
+          ]
+        },
+        "author_id": "1003341736796672002",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1292818086488203264",
+              "name": "Fall Guys"
+            }
+          },
+          {
+            "domain": {
+              "description": "A Video Game Publisher like 'Activision'",
+              "id": "78",
+              "name": "Video Game Publisher"
+            },
+            "entity": {
+              "id": "1131277895010099201",
+              "name": "Epic Games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1131277895010099201",
+              "name": "Epic Games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1292818086488203264",
+              "name": "Fall Guys"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898017464549376",
+              "name": "Multiplayer games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899973419499548",
+              "name": "Battle royale games"
+            }
+          }
+        ],
+        "conversation_id": "2111553230908084269",
+        "created_at": "2026-10-17T20:21:35.000Z",
+        "display_text_range": [
+          0,
+          184
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T21:21:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111553230908084269"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/updzqvNygQ",
+              "end": 208,
+              "expanded_url": "https://x.com/NotPaloIntel/status/2111553230908084269/photo/1",
+              "media_key": "3_2111552905169780736",
+              "start": 185,
+              "url": "https://t.co/updzqvNygQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111553230908084269",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2111552905169780736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 16138,
+          "like_count": 326,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "Tim Sweeney, CEO de Epic Games, ha anunciado que están trabajando en una reestructuración de Fall Guys.\n\nPor ahora, no se han revelado detalles sobre los cambios que recibirá el juego. https://t.co/updzqvNygQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2111823863936090413",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2387,
+          "following_count": 1130,
+          "like_count": 31502,
+          "listed_count": 7,
+          "media_count": 598,
+          "tweet_count": 6433
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1712983847904874496/aQG_ujPY_bigger.jpg",
+          "description": "Good Gamers",
+          "url": "https://twitter.com/GoodGamers",
+          "user_id": [
+            "1394358000618463238"
+          ]
+        },
+        "created_at": "2018-06-03T18:24:46.000Z",
+        "description": "Noticias de videojuegos || Contacto: business.notpalo@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "notpalointel.com",
+                "end": 23,
+                "expanded_url": "http://notpalointel.com",
+                "start": 0,
+                "url": "https://t.co/ClIRR84Ixd"
+              }
+            ]
+          }
+        },
+        "id": "1003341736796672002",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111645765336526881",
+        "name": "NotPalo",
+        "pinned_tweet_id": "2111464750341308909",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1003341736796672002/1779982878",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060020384510971910/GnawrAj0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 269216,
+          "following_count": 346,
+          "like_count": 1491,
+          "listed_count": 696,
+          "media_count": 25569,
+          "tweet_count": 37790
+        },
+        "url": "https://t.co/ClIRR84Ixd",
+        "username": "NotPaloIntel",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-21T04:56:34.000Z",
+        "description": "I made @FGSS_Official, @FNFG_Official and @FGCE_Official |\n\nV.I.PIGEONS 🐦\nLegacy Fall Guys player ✧ 4017+ crowns 👑\nI'm bad in English •\nPfp by @MalesteCity",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 7,
+                "username": "FGSS_Official"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "FNFG_Official"
+              },
+              {
+                "end": 56,
+                "start": 42,
+                "username": "FGCE_Official"
+              },
+              {
+                "end": 155,
+                "start": 143,
+                "username": "MalesteCity"
+              }
+            ]
+          }
+        },
+        "id": "1527875948133109761",
+        "is_identity_verified": false,
+        "location": "The Blunderdome",
+        "most_recent_tweet_id": "2111783795095417239",
+        "name": "Bouncy Bean FG ඞ 🎃",
+        "pinned_tweet_id": "2084668068693791005",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1527875948133109761/1792314023",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111736445266255873/yaU1mJwj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1393,
+          "following_count": 3992,
+          "like_count": 101072,
+          "listed_count": 2,
+          "media_count": 3821,
+          "tweet_count": 21546
+        },
+        "url": "",
+        "username": "FFA_Bean",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

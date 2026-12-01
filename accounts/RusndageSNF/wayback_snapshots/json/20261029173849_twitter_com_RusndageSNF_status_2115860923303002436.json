@@ -1,0 +1,196 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2115817635296457142",
+    "created_at": "2026-10-29T17:38:49.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T18:38:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115860923303002436"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1505107083666276352",
+          "start": 0,
+          "username": "XXSHHZ8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115860923303002436",
+    "in_reply_to_user_id": "1505107083666276352",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115817635296457142",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XXSHHZ8964 绷"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2115817635296457142].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2115817635296457142",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2115817635296457142"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2115817635296457142",
+        "created_at": "2026-10-29T17:38:49.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T18:38:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115860923303002436"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1505107083666276352",
+              "start": 0,
+              "username": "XXSHHZ8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115860923303002436",
+        "in_reply_to_user_id": "1505107083666276352",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115817635296457142",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XXSHHZ8964 绷"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2115860923303002436",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2390,
+          "following_count": 1128,
+          "like_count": 31597,
+          "listed_count": 7,
+          "media_count": 597,
+          "tweet_count": 6455
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-19T09:01:15.000Z",
+        "description": "MTX / 性别代词随意",
+        "id": "1505107083666276352",
+        "is_identity_verified": false,
+        "location": "🌍",
+        "most_recent_tweet_id": "2102840895326535934",
+        "name": "H",
+        "pinned_tweet_id": "2086846283357253960",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1505107083666276352/1788123658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060933292430598144/ZfX8jmLq_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 638,
+          "following_count": 436,
+          "like_count": 3268,
+          "listed_count": 4,
+          "media_count": 318,
+          "tweet_count": 2050
+        },
+        "url": "",
+        "username": "XXSHHZ8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
