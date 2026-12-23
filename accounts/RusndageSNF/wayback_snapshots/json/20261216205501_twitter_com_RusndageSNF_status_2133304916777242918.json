@@ -1,0 +1,461 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1106638172182597632",
+          "name": "IGN"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1106638172182597632",
+          "name": "IGN"
+        }
+      }
+    ],
+    "conversation_id": "2133170531872420316",
+    "created_at": "2026-12-16T20:55:01.000Z",
+    "display_text_range": [
+      5,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T21:55:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133304916777242918"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 4,
+          "id": "18927441",
+          "start": 0,
+          "username": "IGN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133304916777242918",
+    "in_reply_to_user_id": "18927441",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133170531872420316",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IGN yayy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 720,
+        "media_key": "3_2133170528470876160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZqLSyrWwAAfsJv.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1106638172182597632",
+              "name": "IGN"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1106638172182597632",
+              "name": "IGN"
+            }
+          }
+        ],
+        "conversation_id": "2133170531872420316",
+        "created_at": "2026-12-16T20:55:01.000Z",
+        "display_text_range": [
+          5,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T21:55:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133304916777242918"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 4,
+              "id": "18927441",
+              "start": 0,
+              "username": "IGN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133304916777242918",
+        "in_reply_to_user_id": "18927441",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133170531872420316",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IGN yayy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133170528470876160"
+          ]
+        },
+        "author_id": "18927441",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1106638172182597632",
+              "name": "IGN"
+            }
+          },
+          {
+            "domain": {
+              "description": "A film like Rogue One: A Star Wars Story",
+              "id": "86",
+              "name": "Movie"
+            },
+            "entity": {
+              "id": "1817642225267855360",
+              "name": "Doctor Doom"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Movies",
+              "id": "1072936713134071808",
+              "name": "Movies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1106638172182597632",
+              "name": "IGN"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1817642225267855360",
+              "name": "Doctor Doom"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Robert Downey Jr",
+              "id": "809107210773020673",
+              "name": "Robert Downey Jr"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "description": "Robert Downey Jr",
+              "id": "809107210773020673",
+              "name": "Robert Downey Jr"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Robert Downey Jr",
+              "id": "809107210773020673",
+              "name": "Robert Downey Jr"
+            }
+          }
+        ],
+        "conversation_id": "2133170531872420316",
+        "created_at": "2026-12-16T12:01:01.000Z",
+        "display_text_range": [
+          0,
+          181
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T13:01:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133170531872420316"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Robert Downey Jr. changed his Doctor Doom accent halfway through shooting Avengers: Doomsday after hearing a hotel worker from Latvia speak, he has revealed.",
+              "display_url": "bit.ly/49ZT0fW",
+              "end": 181,
+              "expanded_url": "https://bit.ly/49ZT0fW",
+              "images": [
+                {
+                  "height": 720,
+                  "url": "https://pbs.twimg.com/news_img/2133170533210464258/tBQXCKLF?format=jpg&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2133170533210464258/tBQXCKLF?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 158,
+              "status": 200,
+              "title": "Robert Downey Jr. Re-Recorded All His Avengers: Doomsday Dialogue Halfway Through Shooting the Movie After a Chance Encounter With a Latvian Hotel Worker",
+              "unwound_url": "https://www.ign.com/articles/robert-downey-jr-re-recorded-all-his-avengers-doomsday-dialogue-halfway-through-shooting-the-movie-after-a-chance-encounter-with-a-latvian-hotel-worker",
+              "url": "https://t.co/0jWfcV7uPk"
+            },
+            {
+              "display_url": "pic.x.com/cyVVPMEYtJ",
+              "end": 205,
+              "expanded_url": "https://x.com/IGN/status/2133170531872420316/photo/1",
+              "media_key": "3_2133170528470876160",
+              "start": 182,
+              "url": "https://t.co/cyVVPMEYtJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133170531872420316",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2133170528470876160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 739,
+          "impression_count": 828955,
+          "like_count": 6068,
+          "quote_count": 258,
+          "reply_count": 84,
+          "retweet_count": 183
+        },
+        "reply_settings": "everyone",
+        "text": "Robert Downey Jr. changed his Doctor Doom accent halfway through shooting Avengers: Doomsday after hearing a hotel worker from Latvia speak, he has revealed. https://t.co/0jWfcV7uPk https://t.co/cyVVPMEYtJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2133304916777242918",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2409,
+          "following_count": 1150,
+          "like_count": 32193,
+          "listed_count": 7,
+          "media_count": 605,
+          "tweet_count": 6660
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-01-13T03:56:38.000Z",
+        "description": "We're all about GTA 6, movies, TV, and video games! #IGN30",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 58,
+                "start": 52,
+                "tag": "IGN30"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ign.com",
+                "end": 23,
+                "expanded_url": "http://www.ign.com",
+                "start": 0,
+                "url": "https://t.co/ElwEYZzoTf"
+              }
+            ]
+          }
+        },
+        "id": "18927441",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133298879550345232",
+        "name": "IGN",
+        "pinned_tweet_id": "2123431503157940488",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/18927441/1795631093",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125656983202418688/f58numZz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10370040,
+          "following_count": 1440,
+          "like_count": 15790,
+          "listed_count": 25185,
+          "media_count": 202499,
+          "tweet_count": 276761
+        },
+        "url": "https://t.co/ElwEYZzoTf",
+        "username": "IGN",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2132964569131704320"
+      ],
+      "media_source_tweet_id": [
+        "2133064579920085476"
+      ]
+    },
+    "author_id": "1236317911431536640",
+    "conversation_id": "2133219760573952130",
+    "created_at": "2026-12-16T15:16:38.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T16:16:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133219760573952130"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1939830622878347264",
+          "start": 3,
+          "username": "days_luckystar2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CjXO0beetX",
+          "end": 64,
+          "expanded_url": "https://x.com/days_luckystar2/status/2133064579920085476/photo/1",
+          "media_key": "16_2132964569131704320",
+          "start": 41,
+          "url": "https://t.co/CjXO0beetX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133219760573952130",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "16_2132964569131704320"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2065
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133064579920085476",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @days_luckystar2: happy december 16th https://t.co/CjXO0beetX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 278,
+        "media_key": "16_2132964569131704320",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZnP-YWW4AAGGUK.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZnP-YWW4AAGGUK.mp4"
+          }
+        ],
+        "width": 498
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2132964569131704320"
+          ],
+          "media_source_tweet_id": [
+            "2133064579920085476"
+          ]
+        },
+        "author_id": "1236317911431536640",
+        "conversation_id": "2133219760573952130",
+        "created_at": "2026-12-16T15:16:38.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T16:16:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133219760573952130"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1939830622878347264",
+              "start": 3,
+              "username": "days_luckystar2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CjXO0beetX",
+              "end": 64,
+              "expanded_url": "https://x.com/days_luckystar2/status/2133064579920085476/photo/1",
+              "media_key": "16_2132964569131704320",
+              "start": 41,
+              "url": "https://t.co/CjXO0beetX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133219760573952130",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2132964569131704320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2065
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133064579920085476",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @days_luckystar2: happy december 16th https://t.co/CjXO0beetX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2132964569131704320"
+          ]
+        },
+        "author_id": "1939830622878347264",
+        "conversation_id": "2133064579920085476",
+        "created_at": "2026-12-16T05:00:00.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T06:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133064579920085476"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CjXO0beetX",
+              "end": 43,
+              "expanded_url": "https://x.com/days_luckystar2/status/2133064579920085476/photo/1",
+              "media_key": "16_2132964569131704320",
+              "start": 20,
+              "url": "https://t.co/CjXO0beetX"
+            },
+            {
+              "display_url": "x.com/days_luckystar…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/days_luckystar2/status/2000793010007892223",
+              "start": 44,
+              "url": "https://t.co/R5CdKIgWiq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133064579920085476",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2132964569131704320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 602,
+          "impression_count": 98042,
+          "like_count": 8657,
+          "quote_count": 13,
+          "reply_count": 12,
+          "retweet_count": 2065
+        },
+        "referenced_tweets": [
+          {
+            "id": "2000793010007892223",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "happy december 16th https://t.co/CjXO0beetX https://t.co/R5CdKIgWiq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2133219760573952130",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2409,
+          "following_count": 1150,
+          "like_count": 32190,
+          "listed_count": 7,
+          "media_count": 605,
+          "tweet_count": 6658
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-30T23:38:14.000Z",
+        "description": "Personal account/alt of @days_luckystar where I ramble about random things. Tsuruya lover. May not always be SFW; Tread carefully. #DaBears #NYR #NASCAR #Haruhi",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 139,
+                "start": 131,
+                "tag": "DaBears"
+              },
+              {
+                "end": 144,
+                "start": 140,
+                "tag": "NYR"
+              },
+              {
+                "end": 152,
+                "start": 145,
+                "tag": "NASCAR"
+              },
+              {
+                "end": 160,
+                "start": 153,
+                "tag": "Haruhi"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 24,
+                "username": "days_luckystar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "daysluckystar2.straw.page",
+                "end": 23,
+                "expanded_url": "https://daysluckystar2.straw.page",
+                "start": 0,
+                "url": "https://t.co/yeAKBLiimj"
+              }
+            ]
+          }
+        },
+        "id": "1939830622878347264",
+        "is_identity_verified": false,
+        "location": "my fucking bedroom",
+        "most_recent_tweet_id": "2133100523473477738",
+        "name": "DWOLSC’s Personal Account 🆘",
+        "pinned_tweet_id": "1939841208400191889",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939830622878347264/1764551315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127646719940689920/y1YETAzk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 832,
+          "following_count": 235,
+          "like_count": 18408,
+          "listed_count": 3,
+          "media_count": 1999,
+          "tweet_count": 14248
+        },
+        "url": "https://t.co/yeAKBLiimj",
+        "username": "days_luckystar2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

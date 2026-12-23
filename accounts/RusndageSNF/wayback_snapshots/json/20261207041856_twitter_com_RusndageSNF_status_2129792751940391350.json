@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2129792751940391350",
+    "created_at": "2026-12-07T04:18:56.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T05:18:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129792751940391350"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 116,
+          "start": 112,
+          "tag": "mtf"
+        },
+        {
+          "end": 121,
+          "start": 117,
+          "tag": "hrt"
+        },
+        {
+          "end": 126,
+          "start": 122,
+          "tag": "跨性别"
+        },
+        {
+          "end": 130,
+          "start": 127,
+          "tag": "药娘"
+        },
+        {
+          "end": 135,
+          "start": 131,
+          "tag": "xyn"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "723538426943946753",
+          "start": 3,
+          "username": "SweetFoxySophie"
+        }
+      ],
+      "urls": [
+        {
+          "description": "APK SHA-256 75c4b4ab75a596c0801de9c4b1ba9b6a98d9b474de01cdd37e43f8abb84bb959 English Hormone levels on your home screen. Add the Hormone estimate widget and choose an estimated level or your lates...",
+          "display_url": "github.com/SweetSophia/hr…",
+          "end": 110,
+          "expanded_url": "https://github.com/SweetSophia/hrt-tracker-mobile/releases/latest",
+          "images": [
+            {
+              "height": 600,
+              "url": "https://pbs.twimg.com/news_img/2129729938932805632/rgbavZPR?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2129729938932805632/rgbavZPR?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 87,
+          "status": 200,
+          "title": "Release HRT Tracker 1.8.0 for Android · SweetSophia/hrt-tracker-mobile",
+          "unwound_url": "https://github.com/SweetSophia/hrt-tracker-mobile/releases/tag/android-v1.8.0",
+          "url": "https://t.co/IMiKuQgl1Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129792751940391350",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128489182817366504",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SweetFoxySophie: 安卓桌面现在可以添加用药小组件了，早晚各放一个，点一下「记录用药」就能记，点错了还能撤销。以后有新版本，直接在应用里就能下载更新 👉https://t.co/IMiKuQgl1Y \n#mtf #hrt #跨性别 #药娘 #xyn htt…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 601,
+        "media_key": "3_2128472531472379906",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYnafYCWcAIuD8p.png",
+        "width": 800
+      },
+      {
+        "height": 601,
+        "media_key": "3_2128472531837321216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYnafZZXAAAmmmZ.png",
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2129792751940391350",
+        "created_at": "2026-12-07T04:18:56.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T05:18:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129792751940391350"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 116,
+              "start": 112,
+              "tag": "mtf"
+            },
+            {
+              "end": 121,
+              "start": 117,
+              "tag": "hrt"
+            },
+            {
+              "end": 126,
+              "start": 122,
+              "tag": "跨性别"
+            },
+            {
+              "end": 130,
+              "start": 127,
+              "tag": "药娘"
+            },
+            {
+              "end": 135,
+              "start": 131,
+              "tag": "xyn"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "723538426943946753",
+              "start": 3,
+              "username": "SweetFoxySophie"
+            }
+          ],
+          "urls": [
+            {
+              "description": "APK SHA-256 75c4b4ab75a596c0801de9c4b1ba9b6a98d9b474de01cdd37e43f8abb84bb959 English Hormone levels on your home screen. Add the Hormone estimate widget and choose an estimated level or your lates...",
+              "display_url": "github.com/SweetSophia/hr…",
+              "end": 110,
+              "expanded_url": "https://github.com/SweetSophia/hrt-tracker-mobile/releases/latest",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2129729938932805632/rgbavZPR?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2129729938932805632/rgbavZPR?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 87,
+              "status": 200,
+              "title": "Release HRT Tracker 1.8.0 for Android · SweetSophia/hrt-tracker-mobile",
+              "unwound_url": "https://github.com/SweetSophia/hrt-tracker-mobile/releases/tag/android-v1.8.0",
+              "url": "https://t.co/IMiKuQgl1Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129792751940391350",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128489182817366504",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SweetFoxySophie: 安卓桌面现在可以添加用药小组件了，早晚各放一个，点一下「记录用药」就能记，点错了还能撤销。以后有新版本，直接在应用里就能下载更新 👉https://t.co/IMiKuQgl1Y \n#mtf #hrt #跨性别 #药娘 #xyn htt…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128472531472379906",
+            "3_2128472531837321216"
+          ]
+        },
+        "author_id": "723538426943946753",
+        "conversation_id": "2128489182817366504",
+        "created_at": "2026-12-03T13:59:01.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T14:59:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128489182817366504"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 95,
+              "start": 91,
+              "tag": "mtf"
+            },
+            {
+              "end": 100,
+              "start": 96,
+              "tag": "hrt"
+            },
+            {
+              "end": 105,
+              "start": 101,
+              "tag": "跨性别"
+            },
+            {
+              "end": 109,
+              "start": 106,
+              "tag": "药娘"
+            },
+            {
+              "end": 114,
+              "start": 110,
+              "tag": "xyn"
+            }
+          ],
+          "urls": [
+            {
+              "description": "APK SHA-256 75c4b4ab75a596c0801de9c4b1ba9b6a98d9b474de01cdd37e43f8abb84bb959 English Hormone levels on your home screen. Add the Hormone estimate widget and choose an estimated level or your lates...",
+              "display_url": "github.com/SweetSophia/hr…",
+              "end": 89,
+              "expanded_url": "https://github.com/SweetSophia/hrt-tracker-mobile/releases/latest",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2129729938932805632/rgbavZPR?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2129729938932805632/rgbavZPR?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 66,
+              "status": 200,
+              "title": "Release HRT Tracker 1.8.0 for Android · SweetSophia/hrt-tracker-mobile",
+              "unwound_url": "https://github.com/SweetSophia/hrt-tracker-mobile/releases/tag/android-v1.8.0",
+              "url": "https://t.co/IMiKuQgl1Y"
+            },
+            {
+              "display_url": "pic.x.com/BBjkqHmgtU",
+              "end": 138,
+              "expanded_url": "https://x.com/SweetFoxySophie/status/2128489182817366504/photo/1",
+              "media_key": "3_2128472531472379906",
+              "start": 115,
+              "url": "https://t.co/BBjkqHmgtU"
+            },
+            {
+              "display_url": "pic.x.com/BBjkqHmgtU",
+              "end": 138,
+              "expanded_url": "https://x.com/SweetFoxySophie/status/2128489182817366504/photo/2",
+              "media_key": "3_2128472531837321216",
+              "start": 115,
+              "url": "https://t.co/BBjkqHmgtU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128489182817366504",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128472531472379906"
+          },
+          {
+            "media_key": "3_2128472531837321216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 2681,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "安卓桌面现在可以添加用药小组件了，早晚各放一个，点一下「记录用药」就能记，点错了还能撤销。以后有新版本，直接在应用里就能下载更新 👉https://t.co/IMiKuQgl1Y \n#mtf #hrt #跨性别 #药娘 #xyn https://t.co/BBjkqHmgtU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2129792751940391350",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2390,
+          "following_count": 1147,
+          "like_count": 32042,
+          "listed_count": 7,
+          "media_count": 603,
+          "tweet_count": 6632
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-22T15:46:18.000Z",
+        "description": "30s ♀️🍥🇩🇪｜Job: IT Systems Integration, ML, Cybersecurity｜Like: Sports, Gaming, W40K painting, Music\nDM open｜EN/DE + JP/CN (I'm mediocre)\nHRT since 2014-03-19",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/SweetSophia",
+                "end": 23,
+                "expanded_url": "https://github.com/SweetSophia",
+                "start": 0,
+                "url": "https://t.co/uqLNEOuhbF"
+              }
+            ]
+          }
+        },
+        "id": "723538426943946753",
+        "is_identity_verified": false,
+        "location": "Aalen, Deutschland",
+        "most_recent_tweet_id": "2129670543456505937",
+        "name": "Sophie 🍥",
+        "pinned_tweet_id": "2119544933157920859",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/723538426943946753/1578404182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118079938439835648/Lh2tBcZ6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 410,
+          "following_count": 960,
+          "like_count": 3891,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 1245
+        },
+        "url": "https://t.co/uqLNEOuhbF",
+        "username": "SweetFoxySophie",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

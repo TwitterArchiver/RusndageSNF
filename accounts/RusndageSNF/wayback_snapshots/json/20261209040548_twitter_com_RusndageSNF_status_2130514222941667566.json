@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2130154533162754229",
+    "created_at": "2026-12-09T04:05:48.000Z",
+    "display_text_range": [
+      22,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T05:05:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130514222941667566"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1955969450752270346",
+          "start": 0,
+          "username": "Foki_03"
+        },
+        {
+          "end": 21,
+          "id": "2034293217399812096",
+          "start": 9,
+          "username": "shan_bi2158"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130514222941667566",
+    "in_reply_to_user_id": "1955969450752270346",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130259374493122762",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Foki_03 @shan_bi2158 是的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2130154533162754229",
+        "created_at": "2026-12-09T04:05:48.000Z",
+        "display_text_range": [
+          22,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T05:05:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130514222941667566"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1955969450752270346",
+              "start": 0,
+              "username": "Foki_03"
+            },
+            {
+              "end": 21,
+              "id": "2034293217399812096",
+              "start": 9,
+              "username": "shan_bi2158"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130514222941667566",
+        "in_reply_to_user_id": "1955969450752270346",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130259374493122762",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Foki_03 @shan_bi2158 是的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1955969450752270346",
+        "conversation_id": "2130154533162754229",
+        "created_at": "2026-12-08T11:13:07.000Z",
+        "display_text_range": [
+          13,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T12:13:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130259374493122762"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2034293217399812096",
+              "start": 0,
+              "username": "shan_bi2158"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130259374493122762",
+        "in_reply_to_user_id": "2034293217399812096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 246,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130154533162754229",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shan_bi2158 今天有人发帖说发达城市的跨所在的圈子都是同一阶级的，跟落后地区的跨不会玩到一块。\n线下聚会也是，请问是不是真的。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2130514222941667566",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2390,
+          "following_count": 1148,
+          "like_count": 32070,
+          "listed_count": 7,
+          "media_count": 603,
+          "tweet_count": 6637
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-14T12:27:27.000Z",
+        "description": "",
+        "id": "1955969450752270346",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130492023732064639",
+        "name": "枫绮",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129637262904401921/mDvh2IVq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 7,
+          "like_count": 3194,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 1550
+        },
+        "url": "",
+        "username": "Foki_03",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-18T15:38:06.000Z",
+        "description": "MTX/在无证含糖🍥/目前在郑州上学寒暑假不在郑州/欢迎来找我玩来着/hrt26.04.06在8月份断过糖差不多一个月到两周左右，所以目前看起来比较男/还有看见了就要互fo/父母大概率不同意",
+        "id": "2034293217399812096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130352933552415156",
+        "name": "一五🍥",
+        "pinned_tweet_id": "2128404292256362878",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125450502007820288/-v-tJ0I__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 225,
+          "following_count": 128,
+          "like_count": 18614,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 364
+        },
+        "url": "",
+        "username": "shan_bi2158",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127783184536645632"
+      ],
+      "media_source_tweet_id": [
+        "2127863807833968937"
+      ]
+    },
+    "author_id": "1236317911431536640",
+    "conversation_id": "2128070893486399649",
+    "created_at": "2026-12-02T10:16:53.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T11:16:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128070893486399649"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2094822755653087232",
+          "start": 3,
+          "username": "aoteman1can"
+        }
+      ],
+      "urls": [
+        {
+          "description": "厘查 API © 嘉林数据 . Contribute to garinasset/leak-check development by creating an account on GitHub.",
+          "display_url": "github.com/garinasset/lea…",
+          "end": 59,
+          "expanded_url": "https://github.com/garinasset/leak-check",
+          "images": [
+            {
+              "height": 600,
+              "url": "https://pbs.twimg.com/news_img/2126218972492115969/OCURb8hl?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2126218972492115969/OCURb8hl?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 36,
+          "status": 200,
+          "title": "GitHub - garinasset/leak-check: 厘查 API © 嘉林数据",
+          "unwound_url": "https://github.com/garinasset/leak-check",
+          "url": "https://t.co/UL1NqKszue"
+        },
+        {
+          "display_url": "pic.x.com/lXjemxS5HG",
+          "end": 83,
+          "expanded_url": "https://x.com/aoteman1can/status/2127863807833968937/photo/1",
+          "media_key": "3_2127783184536645632",
+          "start": 60,
+          "url": "https://t.co/lXjemxS5HG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128070893486399649",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127783184536645632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 65
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127863807833968937",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aoteman1can: 开盒神器，可千万别拿去乱用啊：  \n\nhttps://t.co/UL1NqKszue https://t.co/lXjemxS5HG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 399,
+        "media_key": "3_2127783184536645632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdniGlbMAAoBSp.png",
+        "width": 546
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127783184536645632"
+          ],
+          "media_source_tweet_id": [
+            "2127863807833968937"
+          ]
+        },
+        "author_id": "1236317911431536640",
+        "conversation_id": "2128070893486399649",
+        "created_at": "2026-12-02T10:16:53.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T11:16:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128070893486399649"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2094822755653087232",
+              "start": 3,
+              "username": "aoteman1can"
+            }
+          ],
+          "urls": [
+            {
+              "description": "厘查 API © 嘉林数据 . Contribute to garinasset/leak-check development by creating an account on GitHub.",
+              "display_url": "github.com/garinasset/lea…",
+              "end": 59,
+              "expanded_url": "https://github.com/garinasset/leak-check",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2126218972492115969/OCURb8hl?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126218972492115969/OCURb8hl?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 36,
+              "status": 200,
+              "title": "GitHub - garinasset/leak-check: 厘查 API © 嘉林数据",
+              "unwound_url": "https://github.com/garinasset/leak-check",
+              "url": "https://t.co/UL1NqKszue"
+            },
+            {
+              "display_url": "pic.x.com/lXjemxS5HG",
+              "end": 83,
+              "expanded_url": "https://x.com/aoteman1can/status/2127863807833968937/photo/1",
+              "media_key": "3_2127783184536645632",
+              "start": 60,
+              "url": "https://t.co/lXjemxS5HG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128070893486399649",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127783184536645632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 65
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127863807833968937",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aoteman1can: 开盒神器，可千万别拿去乱用啊：  \n\nhttps://t.co/UL1NqKszue https://t.co/lXjemxS5HG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127783184536645632"
+          ]
+        },
+        "author_id": "2094822755653087232",
+        "conversation_id": "2127863807833968937",
+        "created_at": "2026-12-01T20:34:00.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T21:34:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127863807833968937"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "厘查 API © 嘉林数据 . Contribute to garinasset/leak-check development by creating an account on GitHub.",
+              "display_url": "github.com/garinasset/lea…",
+              "end": 42,
+              "expanded_url": "https://github.com/garinasset/leak-check",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2126218972492115969/OCURb8hl?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126218972492115969/OCURb8hl?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 19,
+              "status": 200,
+              "title": "GitHub - garinasset/leak-check: 厘查 API © 嘉林数据",
+              "unwound_url": "https://github.com/garinasset/leak-check",
+              "url": "https://t.co/UL1NqKszue"
+            },
+            {
+              "display_url": "pic.x.com/lXjemxS5HG",
+              "end": 66,
+              "expanded_url": "https://x.com/aoteman1can/status/2127863807833968937/photo/1",
+              "media_key": "3_2127783184536645632",
+              "start": 43,
+              "url": "https://t.co/lXjemxS5HG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127863807833968937",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127783184536645632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 914,
+          "impression_count": 242784,
+          "like_count": 966,
+          "quote_count": 0,
+          "reply_count": 27,
+          "retweet_count": 65
+        },
+        "reply_settings": "everyone",
+        "text": "开盒神器，可千万别拿去乱用啊：  \n\nhttps://t.co/UL1NqKszue https://t.co/lXjemxS5HG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2128070893486399649",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2392,
+          "following_count": 1143,
+          "like_count": 32063,
+          "listed_count": 7,
+          "media_count": 602,
+          "tweet_count": 6623
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-01T16:22:47.000Z",
+        "description": "解锁 AI 灵感与效率，用 AI 创造更多可能",
+        "id": "2094822755653087232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128068657670496276",
+        "name": "陈小凯",
+        "pinned_tweet_id": "2112755761155850396",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094822755653087232/1794578098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121240356897603584/IH7KPLEH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11844,
+          "following_count": 7265,
+          "like_count": 5899,
+          "listed_count": 11,
+          "media_count": 1377,
+          "tweet_count": 1513
+        },
+        "url": "",
+        "username": "aoteman1can",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

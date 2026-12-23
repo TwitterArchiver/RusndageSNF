@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1236317911431536640",
+    "conversation_id": "2132780211393679747",
+    "created_at": "2026-12-15T10:10:02.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T11:10:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132780211393679747"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/OpenUncensored…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/OpenUncensored/status/2132473235060998588",
+          "start": 4,
+          "url": "https://t.co/1p4QW5wPbK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132780211393679747",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132473235060998588",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "牛大了 https://t.co/1p4QW5wPbK"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236317911431536640",
+        "conversation_id": "2132780211393679747",
+        "created_at": "2026-12-15T10:10:02.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T11:10:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132780211393679747"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/OpenUncensored…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/OpenUncensored/status/2132473235060998588",
+              "start": 4,
+              "url": "https://t.co/1p4QW5wPbK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132780211393679747",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132473235060998588",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "牛大了 https://t.co/1p4QW5wPbK"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1836848243969286145",
+        "card_uri": "https://t.co/p4fotQQtkh",
+        "conversation_id": "2132473235060998588",
+        "created_at": "2026-12-14T13:50:13.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T14:50:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132473235060998588"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Image-Text-to-Text model with 763B parameters. Download, explore files and run it on Hugging Face.",
+              "display_url": "huggingface.co/OpenUncensored…",
+              "end": 69,
+              "expanded_url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+              "images": [
+                {
+                  "height": 648,
+                  "url": "https://pbs.twimg.com/news_img/2132472462743109633/m8R0VYBA?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2132472462743109633/m8R0VYBA?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 46,
+              "status": 200,
+              "title": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored · Hugging Face",
+              "unwound_url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+              "url": "https://t.co/p4fotQQtkh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132473235060998588",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3928,
+          "impression_count": 387697,
+          "like_count": 5658,
+          "quote_count": 74,
+          "reply_count": 128,
+          "retweet_count": 387
+        },
+        "reply_settings": "everyone",
+        "text": "We uncensored Deepseek v4.1 flash btw. Enjoy\n\nhttps://t.co/p4fotQQtkh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-03-07T15:48:59.000Z",
+        "description": "本体是JMR雪球队退役球圆Snowflake（划去）/糖豆人 JMR F1/ADHDer Trans🏳️‍⚧️\n详细自介看主页置顶喵～\n头像画师@K09412 头图画师也是最好的朋友 @XyanXyan0387",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "K09412"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "username": "XyanXyan0387"
+              }
+            ]
+          }
+        },
+        "id": "1236317911431536640",
+        "is_identity_verified": false,
+        "location": "Hailfern，现居Snoronto（划去）",
+        "most_recent_tweet_id": "2132780211393679747",
+        "name": "Rusndage小雪花❄️🍥",
+        "pinned_tweet_id": "2097348248445104337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236317911431536640/1776786133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078386679447240704/5DG2XoKc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2410,
+          "following_count": 1150,
+          "like_count": 32175,
+          "listed_count": 7,
+          "media_count": 605,
+          "tweet_count": 6655
+        },
+        "url": "",
+        "username": "RusndageSNF",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-19T19:22:22.000Z",
+        "description": "One API for all uncensored LLMs, images and videos.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "openuncensored.com",
+                "end": 23,
+                "expanded_url": "http://openuncensored.com",
+                "start": 0,
+                "url": "https://t.co/oPgpUDe17v"
+              }
+            ]
+          }
+        },
+        "id": "1836848243969286145",
+        "is_identity_verified": false,
+        "location": "New York, USA",
+        "most_recent_tweet_id": "2132701498106654890",
+        "name": "OpenUncensored",
+        "pinned_tweet_id": "2132479958031142913",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1836848243969286145/1795225587",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121009972137828352/spxiPfSt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6534,
+          "following_count": 28,
+          "like_count": 132,
+          "listed_count": 29,
+          "media_count": 13,
+          "tweet_count": 139
+        },
+        "url": "https://t.co/oPgpUDe17v",
+        "username": "OpenUncensored",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
